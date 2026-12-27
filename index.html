@@ -5,215 +5,192 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>MLBB Counter Pick</title>
   <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: var(--tg-theme-bg-color, #0f172a);
-      --card: var(--tg-theme-secondary-bg-color, #1e293b);
-      --text: var(--tg-theme-text-color, #f8fafc);
-      --hint: var(--tg-theme-hint-color, #94a3b8);
-      --accent: var(--tg-theme-button-color, #3b82f6);
-      --accent-text: var(--tg-theme-button-text-color, #ffffff);
+      --bg-dark: #070b14;
+      --card: rgba(19, 29, 51, 0.72);
+      --card-border: rgba(96, 165, 250, 0.16);
+      --text: #f8fafc;
+      --hint: #94a3b8;
+      --accent: #38bdf8;
+      --gold: #fbbf24;
+      --accent-glow: rgba(56, 189, 248, 0.35);
+      --gold-glow: rgba(251, 191, 36, 0.25);
     }
-    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
-    body { background: var(--bg); color: var(--text); padding: 14px; padding-bottom: 40px; }
-    h1 { font-size: 20px; margin-bottom: 4px; }
-    .subtitle { font-size: 13px; color: var(--hint); margin-bottom: 14px; }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      color: var(--text);
+      min-height: 100vh;
+      padding: 16px 14px 48px;
+      background-color: var(--bg-dark);
+      background-image:
+        radial-gradient(circle at 12% 8%, rgba(56, 189, 248, 0.18), transparent 40%),
+        radial-gradient(circle at 88% 15%, rgba(251, 191, 36, 0.13), transparent 42%),
+        radial-gradient(circle at 50% 95%, rgba(99, 102, 241, 0.16), transparent 45%);
+      background-attachment: fixed;
+      overflow-x: hidden;
+    }
+
+    .header {
+      margin-bottom: 16px;
+      animation: fadeDown 0.5s ease-out both;
+    }
+
+    h1 {
+      font-family: 'Rajdhani', sans-serif;
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      background: linear-gradient(90deg, #f8fafc 0%, #38bdf8 55%, #fbbf24 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      line-height: 1.1;
+    }
+
+    .subtitle {
+      font-size: 13px;
+      color: var(--hint);
+      margin-top: 4px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .pulse-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #22c55e;
+      box-shadow: 0 0 8px #22c55e;
+      animation: pulse 1.8s infinite;
+    }
+
+    /* 3 ta asosiy bo'lim (Tabs) */
+    .tabs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 5px;
+      background: rgba(15, 23, 42, 0.85);
+      backdrop-filter: blur(12px);
+      padding: 5px;
+      border-radius: 14px;
+      border: 1px solid var(--card-border);
+      margin-bottom: 14px;
+      animation: fadeDown 0.55s ease-out both;
+    }
+
+    .tab-btn {
+      font-family: 'Rajdhani', sans-serif;
+      font-size: 13.5px;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+      padding: 10px 4px;
+      border: none;
+      border-radius: 10px;
+      background: transparent;
+      color: var(--hint);
+      cursor: pointer;
+      transition: all 0.25s ease;
+      white-space: nowrap;
+    }
+
+    .tab-btn.active {
+      background: linear-gradient(135deg, #0284c7, #38bdf8);
+      color: #ffffff;
+      box-shadow: 0 4px 16px var(--accent-glow);
+    }
+
+    /* Qidiruv */
+    .search-wrap {
+      position: relative;
+      margin-bottom: 12px;
+      animation: fadeUp 0.5s ease-out both;
+    }
+
     .search {
-      width: 100%; padding: 12px 14px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.1);
-      background: var(--card); color: var(--text); font-size: 15px; outline: none; margin-bottom: 12px;
+      width: 100%;
+      padding: 13px 16px;
+      border-radius: 14px;
+      border: 1px solid var(--card-border);
+      background: var(--card);
+      backdrop-filter: blur(12px);
+      color: var(--text);
+      font-size: 15px;
+      outline: none;
+      transition: border-color 0.25s, box-shadow 0.25s;
     }
-    .roles { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 8px; margin-bottom: 12px; }
+
+    .search::placeholder { color: #64748b; }
+
+    .search:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.18), 0 0 18px rgba(56, 189, 248, 0.12);
+    }
+
+    /* Rollar filtri */
+    .roles {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 8px;
+      margin-bottom: 12px;
+      scrollbar-width: none;
+    }
+
     .roles::-webkit-scrollbar { display: none; }
+
     .role-btn {
-      padding: 7px 14px; border-radius: 20px; border: none; background: var(--card);
-      color: var(--text); font-size: 13px; white-space: nowrap; cursor: pointer;
+      font-family: 'Rajdhani', sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+      padding: 7px 15px;
+      border-radius: 20px;
+      border: 1px solid var(--card-border);
+      background: var(--card);
+      color: var(--text);
+      white-space: nowrap;
+      cursor: pointer;
+      transition: all 0.2s ease;
     }
-    .role-btn.active { background: var(--accent); color: var(--accent-text); font-weight: 600; }
-    .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+
+    .role-btn:active { transform: scale(0.94); }
+
+    .role-btn.active {
+      background: linear-gradient(135deg, #f59e0b, #fbbf24);
+      color: #0f172a;
+      border-color: transparent;
+      box-shadow: 0 4px 14px var(--gold-glow);
+    }
+
+    /* Geroylar to'ri */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
     .hero-card {
-      background: var(--card); border-radius: 14px; padding: 14px; cursor: pointer;
-      border: 1px solid rgba(255,255,255,0.06); transition: transform 0.1s;
-    }
-    .hero-card:active { transform: scale(0.97); }
-    .hero-name { font-size: 16px; font-weight: 700; margin-bottom: 4px; }
-    .hero-role { font-size: 12px; color: var(--hint); }
-    /* Modal */
-    .modal-bg {
-      display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.65);
-      align-items: flex-end; justify-content: center; z-index: 10;
-    }
-    .modal-bg.open { display: flex; }
-    .modal {
-      background: var(--bg); width: 100%; max-width: 500px; border-radius: 20px 20px 0 0;
-      padding: 20px; max-height: 85vh; overflow-y: auto; border-top: 1px solid rgba(255,255,255,0.1);
-    }
-    .modal-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
-    .close-btn {
-      background: var(--card); color: var(--text); border: none; width: 32px; height: 32px;
-      border-radius: 50%; font-size: 16px; cursor: pointer;
-    }
-    .section-title { font-size: 13px; font-weight: 700; color: var(--accent); margin: 14px 0 6px; text-transform: uppercase; }
-    .list-item { background: var(--card); padding: 10px 12px; border-radius: 10px; margin-bottom: 6px; font-size: 14px; line-height: 1.4; }
-    .items-row { display: flex; flex-wrap: wrap; gap: 6px; }
-    .item-tag { background: var(--card); padding: 6px 10px; border-radius: 8px; font-size: 13px; border: 1px solid rgba(255,255,255,0.08); }
-    .empty { text-align: center; color: var(--hint); padding: 30px 0; grid-column: span 2; }
-  </style>
-</head>
-<body>
-  <h1>⚔️ MLBB Counter Pick</h1>
-  <div class="subtitle">Raqib geroyini tanlang va qarshi maslahat oling</div>
-
-  <input type="text" id="search" class="search" placeholder="Geroy nomini qidiring (masalan: Chong, Pako)..." />
-
-  <div class="roles" id="roles"></div>
-  <div class="grid" id="grid"></div>
-
-  <div class="modal-bg" id="modalBg">
-    <div class="modal">
-      <div class="modal-header">
-        <div>
-          <h2 id="mName" style="font-size:20px;"></h2>
-          <div id="mRole" style="font-size:13px;color:var(--hint);"></div>
-        </div>
-        <button class="close-btn" id="closeBtn">✕</button>
-      </div>
-      <div class="section-title">⚔️ Qarshi eng yaxshi geroylar</div>
-      <div id="mCounters"></div>
-      <div class="section-title">🎒 Tavsiya etilgan predmetlar</div>
-      <div class="items-row" id="mItems"></div>
-      <div class="section-title">💡 Maslahat</div>
-      <div class="list-item" id="mTip"></div>
-    </div>
-  </div>
-
-  <script>
-    const tg = window.Telegram?.WebApp;
-    if (tg) { tg.ready(); tg.expand(); }
-
-    const HEROES = [
-      { id: "yu_zhong", name: "Yu Zhong", role: "Fighter", aliases: ["chong", "ajdar", "ю чжун"],
-        counters: ["Dyrroth — zirhni keskin kamaytiradi, 1v1 da yutadi.", "Baxia — jon tiklashni 50% ga tushiradi.", "X.Borg — masofadan true damage bilan qiynaydi."],
-        items: ["Dominance Ice", "Sea Halberd", "Glowing Wand"], tip: "Erta o‘yinda passivkasi to‘lguncha uzoq jang qilmang." },
-      { id: "paquito", name: "Paquito", role: "Fighter", aliases: ["pako", "pakito", "пакито"],
-        counters: ["Phoveus — har sakraganda ultasi ishlaydi.", "Esmeralda — qalqonlarini o‘ziga yutadi.", "Khufra — dashlarini to‘xtatadi."],
-        items: ["Antique Cuirass", "Dominance Ice", "Blade Armor"], tip: "Uzoq 1v1 jang qilmang. Skillarini sarflagach hujumga o‘ting." },
-      { id: "phoveus", name: "Phoveus", role: "Fighter", aliases: ["foveus", "фовеус"],
-        counters: ["Esmeralda — qalqonini yutib, bosim o‘tkazadi.", "Dyrroth — dash qilmasdan ham katta zarar beradi.", "Karrie — true damage bilan tez eritadi."],
-        items: ["Sea Halberd", "Dominance Ice", "Radiant Armor"], tip: "Unga qarshi sakrash/dash ko‘p bo‘lgan geroylar olmang." },
-      { id: "dyrroth", name: "Dyrroth", role: "Fighter", aliases: ["dirot", "дирот"],
-        counters: ["Argus — ultasi paytida o‘lmaydi.", "Guinevere — tezda havoga ko‘tarib yo‘q qiladi.", "Minsitthar — 2-skillini bloklaydi."],
-        items: ["Dominance Ice", "Antique Cuirass", "Wind of Nature"], tip: "2-skilli (zirh sindirishi) o‘tib ketgach hujum qiling." },
-      { id: "aldous", name: "Aldous", role: "Fighter", aliases: ["aldos", "алдос"],
-        counters: ["Lunox — ultasi bilan zarbasidan qochadi.", "Masha — qalin HP bilan zarbasini ko‘taradi.", "Akai — uchib kelganda devorga qisadi."],
-        items: ["Wind of Nature", "Winter Crown", "Twilight Armor"], tip: "Erta o‘yinda stek yig‘ishiga yo‘l qo‘ymang." },
-      { id: "chou", name: "Chou", role: "Fighter", aliases: ["чоу", "шу"],
-        counters: ["Phoveus — dashlari tufayli ustunlik qiladi.", "Diggie — ultasini bekor qiladi.", "Minsitthar — ultasi ichida sakray olmaydi."],
-        items: ["Antique Cuirass", "Tough Boots", "Immortality"], tip: "Erta o‘yinda minorangizga yaqin turing." },
-      { id: "fanny", name: "Fanny", role: "Assassin", aliases: ["fanni", "фанни"],
-        counters: ["Khufra — troslarini uzib qo‘yadi.", "Franco — ultasi bilan qotiradi.", "Saber — bir kombo bilan yo‘q qiladi."],
-        items: ["Antique Cuirass", "Wind of Nature", "Winter Crown"], tip: "Moviy Baffini (Blue Buff) olib qo‘ysangiz kuchsizlanadi." },
-      { id: "gusion", name: "Gusion", role: "Assassin", aliases: ["gushon", "гусион"],
-        counters: ["Minsitthar — sakrashini to‘xtatadi.", "Khufra — kombinatsiyasini buzadi.", "Lolita — pichoqlarini qaytaradi."],
-        items: ["Athena's Shield", "Radiant Armor", "Winter Crown"], tip: "Pichoqlari tegsa, yon tomonga qoching." },
-      { id: "hayabusa", name: "Hayabusa", role: "Assassin", aliases: ["xayabusa", "хая"],
-        counters: ["Saber — soyasidan chiqishi bilan ultasini beradi.", "Khufra — soyalarga sakrashini to‘xtatadi.", "Minsitthar — soyasiga sakray olmaydi."],
-        items: ["Wind of Nature", "Winter Crown", "Antique Cuirass"], tip: "Ultasi paytida minionlar yonida turing." },
-      { id: "ling", name: "Ling", role: "Assassin", aliases: ["линг"],
-        counters: ["Kaja / Franco — ultasi bilan to‘xtatadi.", "Khufra — devordan sakraganda ushlaydi.", "Saber — qilich terishga qo‘ymaydi."],
-        items: ["Antique Cuirass", "Wind of Nature", "Winter Crown"], tip: "Moviy Baffga (Blue Buff) juda bog‘liq." },
-      { id: "saber", name: "Saber", role: "Assassin", aliases: ["seyber", "сабер"],
-        counters: ["Diggie — ultasi bilan qutqaradi.", "Argus — ultasi bilan tirik qoladi.", "Benedetta — 2-skilli bilan himoyalanadi."],
-        items: ["Antique Cuirass", "Wind of Nature", "Immortality"], tip: "Yolg‘iz yurmang va butazorlardan uzoqroq turing." },
-      { id: "tigreal", name: "Tigreal", role: "Tank", aliases: ["tigril", "тигрил"],
-        counters: ["Diggie — hamma nazoratini bekor qiladi.", "Valir — 2-skilli bilan itarib yuboradi.", "Akai — jangdan chiqarib tashlaydi."],
-        items: ["Tough Boots", "Purify (spell)", "Immortality"], tip: "Bir joyda to‘planib turmang." },
-      { id: "franco", name: "Franco", role: "Tank", aliases: ["franko", "франко"],
-        counters: ["Diggie — boshqa CC lardan qutqaradi.", "Tigreal — o‘zi ilmog‘iga tushib ultasini beradi.", "Wanwan — 2-skilli bilan qochadi."],
-        items: ["Tough Boots", "Immortality", "Antique Cuirass"], tip: "Minionlar ortida yuring." },
-      { id: "layla", name: "Layla", role: "Marksman", aliases: ["leyla", "лайла"],
-        counters: ["Hayabusa — bir zumda yaqinlashadi.", "Saber — butazor ichidan chiqib oladi.", "Natalia — ko‘rinmas bo‘lib hujum qiladi."],
-        items: ["Blade Armor", "Dominance Ice", "Twilight Armor"], tip: "O‘yinni kech bosqichga cho‘zmang." },
-      { id: "miya", name: "Miya", role: "Marksman", aliases: ["мия"],
-        counters: ["Belerick — zarbasini o‘ziga qaytaradi.", "Saber — bir zumda yo‘q qiladi.", "Karina — oddiy zarbalarga immunitet oladi."],
-        items: ["Blade Armor", "Dominance Ice", "Wind of Nature"], tip: "Ultasini ishlatgandan keyin hujum qiling." },
-      { id: "granger", name: "Granger", role: "Marksman", aliases: ["grenjer", "грейнджер"],
-        counters: ["Lolita — o‘qlarini qaytaradi.", "Hayabusa — bir kombo bilan oladi.", "Chou — yaqinlashib yo‘q qiladi."],
-        items: ["Antique Cuirass", "Blade Armor", "Wind of Nature"], tip: "1-skilli o‘qlari tugashini kuting." },
-      { id: "brody", name: "Brody", role: "Marksman", aliases: ["brodi", "броди"],
-        counters: ["Hayabusa — tez yaqinlashadi.", "Karrie — tez hujumi bilan yutadi.", "Natalia — ko‘rinmas bo‘lib qiynaydi."],
-        items: ["Antique Cuirass", "Dominance Ice", "Wind of Nature"], tip: "4 ta mark yig‘ilmasdan jangdan chiqing." },
-      { id: "wanwan", name: "Wanwan", role: "Marksman", aliases: ["vanvan", "ванван"],
-        counters: ["Phoveus — sakrashlari juda qulay.", "Khufra — harakatini to‘xtatadi.", "Franco — ultasi bilan ushlaydi."],
-        items: ["Wind of Nature", "Winter Crown", "Dominance Ice"], tip: "Ultasi ochilganda Winter Crown bosing." },
-      { id: "kagura", name: "Kagura", role: "Mage", aliases: ["кагура"],
-        counters: ["Gusion — tez yo‘q qiladi.", "Hayabusa — bir kombo bilan o‘ldiradi.", "Athena's Shield — zararini keskin kamaytiradi."],
-        items: ["Athena's Shield", "Radiant Armor", "Tough Boots"], tip: "Soyaboni qo‘lida bo‘lmaganda hujum qiling." },
-      { id: "nana", name: "Nana", role: "Mage", aliases: ["нана"],
-        counters: ["Hayabusa — passivkasini tushirib o‘ldiradi.", "Lancelot — Molinadan qochadi.", "Kagura — masofadan bosim o‘tkazadi."],
-        items: ["Athena's Shield", "Tough Boots", "Winter Crown"], tip: "Molina (mushuk) ni boshqa narsaga sarflashini kuting." }
-    ];
-
-    const ROLES = ["Barchasi", "Fighter", "Assassin", "Mage", "Marksman", "Tank"];
-    let activeRole = "Barchasi";
-
-    const rolesEl = document.getElementById("roles");
-    const gridEl = document.getElementById("grid");
-    const searchEl = document.getElementById("search");
-    const modalBg = document.getElementById("modalBg");
-
-    function renderRoles() {
-      rolesEl.innerHTML = ROLES.map(r =>
-        `<button class="role-btn ${r === activeRole ? "active" : ""}" data-role="${r}">${r}</button>`
-      ).join("");
-      rolesEl.querySelectorAll("button").forEach(btn => {
-        btn.onclick = () => {
-          activeRole = btn.dataset.role;
-          renderRoles();
-          renderHeroes();
-        };
-      });
-    }
-
-    function renderHeroes() {
-      const q = searchEl.value.trim().toLowerCase();
-      const filtered = HEROES.filter(h => {
-        const matchRole = activeRole === "Barchasi" || h.role === activeRole;
-        const matchQuery = !q || h.name.toLowerCase().includes(q) || h.aliases.some(a => a.includes(q));
-        return matchRole && matchQuery;
-      });
-      if (!filtered.length) {
-        gridEl.innerHTML = `<div class="empty">Geroy topilmadi</div>`;
-        return;
-      }
-      gridEl.innerHTML = filtered.map(h =>
-        `<div class="hero-card" data-id="${h.id}">
-          <div class="hero-name">${h.name}</div>
-          <div class="hero-role">${h.role}</div>
-        </div>`
-      ).join("");
-      gridEl.querySelectorAll(".hero-card").forEach(card => {
-        card.onclick = () => openHero(card.dataset.id);
-      });
-    }
-
-    function openHero(id) {
-      const h = HEROES.find(x => x.id === id);
-      if (!h) return;
-      document.getElementById("mName").textContent = h.name;
-      document.getElementById("mRole").textContent = h.role;
-      document.getElementById("mCounters").innerHTML = h.counters.map(c => `<div class="list-item">• ${c}</div>`).join("");
-      document.getElementById("mItems").innerHTML = h.items.map(i => `<span class="item-tag">${i}</span>`).join("");
-      document.getElementById("mTip").textContent = h.tip;
-      modalBg.classList.add("open");
-    }
-
-    document.getElementById("closeBtn").onclick = () => modalBg.classList.remove("open");
-    modalBg.onclick = (e) => { if (e.target === modalBg) modalBg.classList.remove("open"); };
-    searchEl.oninput = renderHeroes;
-
-    renderRoles();
-    renderHeroes();
-  </script>
-</body>
-</html>
-
+      position: relative;
+      background: var(--card);
+      backdrop-filter: blur(10px);
+      border-radius: 15px;
+      padding: 14px;
+      cursor: pointer;
+      border: 1px solid var(--card-border);
+      overflow: hidden;
+      transition: transform 0.18s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+      animation: cardIn 0
+    
