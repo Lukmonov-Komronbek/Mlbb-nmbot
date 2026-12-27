@@ -653,4 +653,197 @@
         spell: "Petrify / Flicker"
       },
       hayabusa: {
-        items: ["Tough Boots", "Sky Piercer
+        items: ["Tough Boots", "Sky Piercer", "Hunter Strike", "Malefic Roar", "Blade of Despair", "Rose Gold Meteor"],
+emblem: "Assassin Emblem • Rupture / Seasoned Hunter / Lethal Ignition",
+        spell: "Retribution"
+      },
+      ling: {
+        items: ["Tough Boots", "Berserker's Fury", "Endless Battle", "Malefic Roar", "Blade of Despair", "Rose Gold Meteor"],
+        emblem: "Assassin Emblem • Swift / Seasoned Hunter / Killing Spree",
+        spell: "Retribution"
+      },
+      fanny: {
+        items: ["Tough Boots", "Blade of the Heptaseas", "Hunter Strike", "Malefic Roar", "Antique Cuirass", "Immortality"],
+        emblem: "Assassin Emblem • Thrill / Festival of Blood / Lethal Ignition",
+        spell: "Retribution"
+      },
+      belerick: {
+        items: ["Tough Boots", "Cursed Helmet", "Blade Armor", "Dominance Ice", "Radiant Armor", "Immortality"],
+        emblem: "Tank Emblem • Vitality / Tenacity / Concussive Blast",
+        spell: "Vengeance"
+      },
+      tigreal: {
+        items: ["Tough Boots", "Dominance Ice", "Athena's Shield", "Antique Cuirass", "Oracle", "Immortality"],
+        emblem: "Tank Emblem • Firmness / Pull Yourself Together / Concussive Blast",
+        spell: "Flicker"
+      },
+      miya: {
+        items: ["Swift Boots", "Windtalker", "Haas's Claws", "Berserker's Fury", "Malefic Roar", "Wind of Nature"],
+        emblem: "Marksman Emblem • Swift / Weapons Master / Quantum Charge",
+        spell: "Inspire"
+      },
+      brody: {
+        items: ["Warrior Boots", "Blade of the Heptaseas", "Malefic Roar", "Blade of Despair", "Wind of Nature", "Immortality"],
+        emblem: "Assassin Emblem • Thrill / Weapons Master / Quantum Charge",
+        spell: "Flicker"
+      },
+      kagura: {
+        items: ["Arcane Boots", "Lightning Truncheon", "Genius Wand", "Holy Crystal", "Divine Glaive", "Winter Crown"],
+        emblem: "Mage Emblem • Rupture / Bargain Hunter / Lethal Ignition",
+        spell: "Flicker / Flameshot"
+      },
+      nana: {
+        items: ["Arcane Boots", "Clock of Destiny", "Lightning Truncheon", "Glowing Wand", "Divine Glaive", "Holy Crystal"],
+        emblem: "Mage Emblem • Rupture / Bargain Hunter / Impure Rage",
+        spell: "Flameshot / Flicker"
+      }
+    };
+
+    let activeRole = "Barchasi";
+    let activeBuildRole = "Barchasi";
+
+    const tabHeroes = document.getElementById("tabHeroes");
+    const tabTeam = document.getElementById("tabTeam");
+    const tabBuilds = document.getElementById("tabBuilds");
+    const heroesSection = document.getElementById("heroesSection");
+    const teamSection = document.getElementById("teamSection");
+    const buildsSection = document.getElementById("buildsSection");
+    const subtitleEl = document.getElementById("subtitle");
+    const rolesEl = document.getElementById("roles");
+    const buildRolesEl = document.getElementById("buildRoles");
+    const gridEl = document.getElementById("grid");
+    const buildsListEl = document.getElementById("buildsList");
+    const searchEl = document.getElementById("search");
+    const buildSearchEl = document.getElementById("buildSearch");
+    const modalBg = document.getElementById("modalBg");
+
+    function switchTab(activeBtn, activeSec) {
+      [tabHeroes, tabTeam, tabBuilds].forEach(b => b.classList.remove("active"));
+      [heroesSection, teamSection, buildsSection].forEach(s => s.classList.add("hidden"));
+      activeBtn.classList.add("active");
+      activeSec.classList.remove("hidden");
+    }
+
+    tabHeroes.onclick = () => switchTab(tabHeroes, heroesSection);
+    tabTeam.onclick = () => switchTab(tabTeam, teamSection);
+    tabBuilds.onclick = () => switchTab(tabBuilds, buildsSection);
+
+    async function loadHeroes() {
+      try {
+        const res = await fetch("/api/heroes");
+        const data = await res.json();
+        HEROES = Object.entries(data).map(([id, h]) => ({ id, ...h }));
+        subtitleEl.textContent = `Bazada ${HEROES.length} ta geroy mavjud • Jonli`;
+        renderRoles();
+        renderBuildRoles();
+        renderHeroes();
+        renderBuilds();
+      } catch (e) {
+        subtitleEl.textContent = "Bazani yuklashda xatolik yuz berdi";
+      }
+    }
+
+    function renderRoles() {
+      rolesEl.innerHTML = ROLES.map(r =>
+        `<button class="role-btn ${r === activeRole ? "active" : ""}" data-role="${r}">${r}</button>`
+      ).join("");
+      rolesEl.querySelectorAll("button").forEach(btn => {
+        btn.onclick = () => {
+          activeRole = btn.dataset.role;
+          renderRoles();
+          renderHeroes();
+        };
+      });
+    }
+
+    function renderBuildRoles() {
+      buildRolesEl.innerHTML = ROLES.map(r =>
+        `<button class="role-btn ${r === activeBuildRole ? "active" : ""}" data-role="${r}">${r}</button>`
+      ).join("");
+      buildRolesEl.querySelectorAll("button").forEach(btn => {
+        btn.onclick = () => {
+          activeBuildRole = btn.dataset.role;
+          renderBuildRoles();
+          renderBuilds();
+        };
+      });
+    }
+
+    function renderHeroes() {
+      const q = searchEl.value.trim().toLowerCase();
+      const filtered = HEROES.filter(h => {
+        const matchRole = activeRole === "Barchasi" || h.role === activeRole;
+        const matchQuery = !q ||
+          h.name.toLowerCase().includes(q) ||
+          (h.aliases && h.aliases.some(a => a.toLowerCase().includes(q)));
+        return matchRole && matchQuery;
+      });
+      if (!filtered.length) {
+        gridEl.innerHTML = `<div class="empty">😔 Bunday geroy topilmadi</div>`;
+        return;
+      }
+      gridEl.innerHTML = filtered.map((h, i) =>
+        `<div class="hero-card role-${h.role}" data-id="${h.id}" style="animation-delay:${Math.min(i * 0.02, 0.3)}s">
+          <div class="hero-name">${h.name}</div>
+          <div class="hero-role">${h.role}</div>
+        </div>`
+      ).join("");
+      gridEl.querySelectorAll(".hero-card").forEach(card => {
+        card.onclick = () => openHero(card.dataset.id);
+      });
+    }
+
+    function renderBuilds() {
+      const q = buildSearchEl.value.trim().toLowerCase();
+      const filtered = HEROES.filter(h => {
+        const matchRole = activeBuildRole === "Barchasi" || h.role === activeBuildRole;
+        const matchQuery = !q ||
+          h.name.toLowerCase().includes(q) ||
+          (h.aliases && h.aliases.some(a => a.toLowerCase().includes(q)));
+        return matchRole && matchQuery;
+      });
+      if (!filtered.length) {
+        buildsListEl.innerHTML = `<div class="empty">😔 Bunday geroy topilmadi</div>`;
+        return;
+      }
+      buildsListEl.innerHTML = filtered.map((h, i) => {
+        const b = CUSTOM_BUILDS[h.id] || DEFAULT_BUILDS[h.role] || DEFAULT_BUILDS.Fighter;
+        return `
+          <div class="build-card role-${h.role}" style="animation-delay:${Math.min(i * 0.02, 0.25)}s">
+            <div class="build-header">
+              <div>
+                <div class="build-name">${h.name}</div>
+                <div style="font-size:11px;font-weight:700;color:${ROLE_COLORS[h.role] || '#38bdf8'};text-transform:uppercase;">${h.role}</div>
+              </div>
+              <div class="build-spell">✨ ${b.spell}</div>
+            </div>
+            <div class="build-label">🎒 Build (Predmetlar)</div>
+            <div class="build-items">${b.items.map(it => `<span class="b-item">${it}</span>`).join("")}</div>
+            <div class="build-label">🛡 Emblema & Talent</div>
+            <div class="b-emblem">${b.emblem}</div>
+          </div>`;
+      }).join("");
+    }
+
+    function openHero(id) {
+      const h = HEROES.find(x => x.id === id);
+      if (!h) return;
+      document.getElementById("mName").textContent = h.name;
+      const mRole = document.getElementById("mRole");
+      mRole.textContent = h.role;
+      mRole.style.color = ROLE_COLORS[h.role] || "#38bdf8";
+      document.getElementById("mCounters").innerHTML = h.counters.map(c => `<div class="list-item">• ${c}</div>`).join("");
+      document.getElementById("mItems").innerHTML = h.items.map(i => `<span class="item-tag">${i}</span>`).join("");
+      document.getElementById("mTip").textContent = h.tip;
+      modalBg.classList.add("open");
+    }
+
+    document.getElementById("closeBtn").onclick = () => modalBg.classList.remove("open");
+    modalBg.onclick = (e) => { if (e.target === modalBg) modalBg.classList.remove("open"); };
+    searchEl.oninput = renderHeroes;
+    buildSearchEl.oninput = renderBuilds;
+
+    loadHeroes();
+  </script>
+</body>
+</html>
