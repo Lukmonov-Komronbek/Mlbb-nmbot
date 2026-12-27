@@ -192,5 +192,465 @@
       border: 1px solid var(--card-border);
       overflow: hidden;
       transition: transform 0.18s ease, border-color 0.2s ease, box-shadow 0.2s ease;
-      animation: cardIn 0
-    
+      animation: cardIn 0.35s ease-out both;
+    }
+
+    .hero-card::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 4px; height: 100%;
+      background: var(--role-color, var(--accent));
+      box-shadow: 0 0 10px var(--role-color, var(--accent));
+    }
+
+    .hero-card:active {
+      transform: scale(0.95);
+      border-color: var(--role-color, var(--accent));
+    }
+
+    .hero-name {
+      font-family: 'Rajdhani', sans-serif;
+      font-size: 19px;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+      margin-bottom: 5px;
+      padding-left: 6px;
+    }
+
+    .hero-role {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--role-color, var(--hint));
+      padding-left: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .role-Fighter  { --role-color: #f97316; }
+    .role-Assassin { --role-color: #f43f5e; }
+    .role-Mage     { --role-color: #a855f7; }
+    .role-Marksman { --role-color: #fbbf24; }
+    .role-Tank     { --role-color: #38bdf8; }
+    .role-Support  { --role-color: #34d399; }
+
+    /* Solo / Duo / Squad bo'limi */
+    .team-card {
+      background: var(--card);
+      backdrop-filter: blur(12px);
+      border-radius: 16px;
+      padding: 16px;
+      margin-bottom: 12px;
+      border: 1px solid var(--card-border);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+      animation: fadeUp 0.4s ease-out both;
+    }
+
+    .team-card:nth-child(2) { animation-delay: 0.08s; }
+    .team-card:nth-child(3) { animation-delay: 0.16s; }
+
+    .team-title {
+      font-family: 'Rajdhani', sans-serif;
+      font-size: 21px;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      margin-bottom: 4px;
+      color: var(--gold);
+    }
+
+    .team-desc {
+      font-size: 13px;
+      color: var(--hint);
+      margin-bottom: 12px;
+    }
+
+    .team-line {
+      font-size: 14px;
+      line-height: 1.55;
+      margin-bottom: 7px;
+      padding: 7px 10px;
+      background: rgba(15, 23, 42, 0.55);
+      border-radius: 10px;
+      border-left: 3px solid var(--accent);
+    }
+
+    .team-tip {
+      margin-top: 12px;
+      padding: 11px 12px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.14), rgba(251, 191, 36, 0.08));
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      font-size: 13px;
+      line-height: 1.45;
+    }
+
+    /* Build & Emblema kartochkalari */
+    .build-card {
+      position: relative;
+      background: var(--card);
+      backdrop-filter: blur(12px);
+      border-radius: 16px;
+      padding: 14px;
+      margin-bottom: 12px;
+      border: 1px solid var(--card-border);
+      overflow: hidden;
+      animation: cardIn 0.35s ease-out both;
+    }
+
+    .build-card::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 4px; height: 100%;
+      background: var(--role-color, var(--accent));
+    }
+
+    .build-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+      padding-left: 6px;
+    }
+
+    .build-name {
+      font-family: 'Rajdhani', sans-serif;
+      font-size: 21px;
+      font-weight: 700;
+    }
+
+    .build-spell {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 8px;
+      background: rgba(56, 189, 248, 0.16);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: #bae6fd;
+    }
+
+    .build-label {
+      font-family: 'Rajdhani', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--gold);
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      margin: 8px 0 6px 6px;
+    }
+
+    .build-items {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding-left: 6px;
+    }
+
+    .b-item {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 9px;
+      border-radius: 8px;
+      background: rgba(15, 23, 42, 0.7);
+      border: 1px solid rgba(251, 191, 36, 0.28);
+      color: #fef3c7;
+    }
+
+    .b-emblem {
+      margin-left: 6px;
+      font-size: 13px;
+      line-height: 1.45;
+      padding: 8px 10px;
+      border-radius: 10px;
+      background: rgba(15, 23, 42, 0.55);
+      border-left: 3px solid var(--role-color, var(--accent));
+    }
+
+    /* Modal */
+    .modal-bg {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(2, 6, 23, 0.72);
+      backdrop-filter: blur(6px);
+      align-items: flex-end;
+      justify-content: center;
+      z-index: 20;
+    }
+
+    .modal-bg.open {
+      display: flex;
+      animation: fadeIn 0.2s ease-out both;
+    }
+
+    .modal {
+      background: linear-gradient(180deg, #111a2e 0%, #090e1a 100%);
+      width: 100%;
+      max-width: 500px;
+      border-radius: 24px 24px 0 0;
+      padding: 20px 18px 28px;
+      max-height: 85vh;
+      overflow-y: auto;
+      border-top: 1px solid rgba(56, 189, 248, 0.35);
+      box-shadow: 0 -10px 40px rgba(0, 0, 0, 0.6);
+      animation: slideUp 0.28s cubic-bezier(0.16, 1, 0.3, 1) both;
+    }
+
+    .modal-handle {
+      width: 42px;
+      height: 4px;
+      border-radius: 99px;
+      background: rgba(148, 163, 184, 0.4);
+      margin: 0 auto 14px;
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+
+    .modal-title {
+      font-family: 'Rajdhani', sans-serif;
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      line-height: 1;
+    }
+
+    .close-btn {
+      background: rgba(30, 41, 59, 0.9);
+      color: var(--text);
+      border: 1px solid var(--card-border);
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .section-title {
+      font-family: 'Rajdhani', sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      color: var(--accent);
+      margin: 16px 0 8px;
+      text-transform: uppercase;
+    }
+
+    .list-item {
+      background: rgba(30, 41, 59, 0.6);
+      border: 1px solid rgba(148, 163, 184, 0.12);
+      padding: 11px 13px;
+      border-radius: 12px;
+      margin-bottom: 7px;
+      font-size: 14px;
+      line-height: 1.45;
+    }
+
+    .items-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .item-tag {
+      background: linear-gradient(135deg, rgba(251, 191, 36, 0.14), rgba(245, 158, 11, 0.08));
+      border: 1px solid rgba(251, 191, 36, 0.3);
+      color: #fde68a;
+      padding: 7px 12px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .empty {
+      text-align: center;
+      color: var(--hint);
+      padding: 36px 0;
+      grid-column: span 2;
+      font-size: 15px;
+    }
+
+    .hidden { display: none; }
+
+    @keyframes fadeDown {
+      from { opacity: 0; transform: translateY(-10px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(14px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes cardIn {
+      from { opacity: 0; transform: translateY(10px) scale(0.97); }
+      to   { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    @keyframes slideUp {
+      from { transform: translateY(100%); }
+      to   { transform: translateY(0); }
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to   { opacity: 1; }
+    }
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.3); opacity: 0.65; }
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>⚔️ MLBB Counter Pick</h1>
+    <div class="subtitle">
+      <span class="pulse-dot"></span>
+      <span id="subtitle">Baza yuklanmoqda...</span>
+    </div>
+  </div>
+
+  <div class="tabs">
+    <button class="tab-btn active" id="tabHeroes">⚔️ GEROYLAR</button>
+    <button class="tab-btn" id="tabTeam">🏆 REJIM</button>
+    <button class="tab-btn" id="tabBuilds">🛠 BUILD</button>
+  </div>
+
+  <!-- 1. Geroylar bo'limi -->
+  <div id="heroesSection">
+    <div class="search-wrap">
+      <input type="text" id="search" class="search" placeholder="🔍 Geroy nomini qidiring (Belerick, Chong...)" />
+    </div>
+    <div class="roles" id="roles"></div>
+    <div class="grid" id="grid"></div>
+  </div>
+
+  <!-- 2. Solo / Duo / Squad bo'limi -->
+  <div id="teamSection" class="hidden">
+    <div class="team-card">
+      <div class="team-title">👤 SOLO RANK</div>
+      <div class="team-desc">O‘zingiz o‘yinni ko‘tarish (carry qilish) uchun eng yaxshi geroylar</div>
+      <div class="team-line">⚔️ <b>Jungler:</b> Hayabusa, Ling, Nolan, Julian, Aamon, Saber</div>
+      <div class="team-line">🛡 <b>EXP Lane:</b> Yu Zhong, Dyrroth, Arlott, X.Borg, Lapu-Lapu, Terizla</div>
+      <div class="team-line">🏹 <b>Gold Lane:</b> Brody, Granger, Wanwan, Beatrix, Clint, Melissa</div>
+      <div class="team-line">🔮 <b>Mid Lane:</b> Kagura, Vexana, Nana, Xavier, Lunox, Cecilion</div>
+      <div class="team-tip">💡 <b>Maslahat:</b> Solo’da jamoaga kamroq bog‘liq bo‘ladigan va minorani (turret) tez sindira oladigan geroylar oling.</div>
+    </div>
+
+    <div class="team-card">
+      <div class="team-title">👥 DUO (2 KISHI)</div>
+      <div class="team-desc">Birga o‘ynash uchun eng kuchli bog‘lamalar (combo)</div>
+      <div class="team-line">• <b>Angela + Ling / Hayabusa / Yu Zhong</b> — o‘ldirib bo‘lmaydigan hujum.</div>
+      <div class="team-line">• <b>Tigreal / Atlas + Vexana / Odette / Guinevere</b> — jangni bitta komboda yutish.</div>
+      <div class="team-line">• <b>Floryn / Estes + Brody / Miya / Karrie</b> — doimiy jon tiklash va himoya.</div>
+      <div class="team-line">• <b>Franco / Kaja + Saber / Eudora</b> — raqibning eng kuchli geroyini bir zumda o‘chirish.</div>
+      <div class="team-tip">💡 <b>Maslahat:</b> Biringiz Roam (yordamchi), ikkinchingiz Jungler yoki Gold Lane oling — xaritani to‘liq nazorat qilasiz.</div>
+    </div>
+
+    <div class="team-card">
+      <div class="team-title">🏆 SQUAD (5 KISHI)</div>
+      <div class="team-desc">Muvozanatli 5v5 jamoa tarkibi</div>
+      <div class="team-line"><b>1️⃣ Meta Combo (Teamfight):</b><br>EXP: Terizla / Yu Zhong • Jungle: Hayabusa / Ling / Fredrinn • Mid: Vexana / Novaria / Valentina • Gold: Brody / Claude / Beatrix • Roam: Tigreal / Atlas / Diggie / Mathilda</div>
+      <div class="team-line"><b>2️⃣ Tez bosim (Early Aggression):</b><br>EXP: Dyrroth / Arlott • Jungle: Nolan / Fanny / Martis • Mid: Kagura / Lylia / Pharsa • Gold: Wanwan / Brody / Karrie • Roam: Khufra / Franco / Chou</div>
+      <div class="team-tip">💡 <b>Maslahat:</b> Squad o‘yinida albatta 1 ta kuchli tank/CC, 1 ta anti-heal va Lord/Turtle ustida sinxron harakat bo‘lsin.</div>
+    </div>
+  </div>
+
+  <!-- 3. Build & Emblema bo'limi -->
+  <div id="buildsSection" class="hidden">
+    <div class="search-wrap">
+      <input type="text" id="buildSearch" class="search" placeholder="🔍 Build qidirish (masalan: Yu Zhong, Miya...)" />
+    </div>
+    <div class="roles" id="buildRoles"></div>
+    <div id="buildsList"></div>
+  </div>
+
+  <!-- Hero Counter Modal -->
+  <div class="modal-bg" id="modalBg">
+    <div class="modal">
+      <div class="modal-handle"></div>
+      <div class="modal-header">
+        <div>
+          <div class="modal-title" id="mName"></div>
+          <div id="mRole" style="font-size:13px;font-weight:600;margin-top:4px;text-transform:uppercase;letter-spacing:0.6px;"></div>
+        </div>
+        <button class="close-btn" id="closeBtn">✕</button>
+      </div>
+      <div class="section-title">⚔️ Qarshi eng yaxshi geroylar</div>
+      <div id="mCounters"></div>
+      <div class="section-title">🎒 Tavsiya etilgan predmetlar</div>
+      <div class="items-row" id="mItems"></div>
+      <div class="section-title">💡 Strategik maslahat</div>
+      <div class="list-item" id="mTip"></div>
+    </div>
+  </div>
+
+  <script>
+    const tg = window.Telegram?.WebApp;
+    if (tg) { tg.ready(); tg.expand(); }
+
+    let HEROES = [];
+    const ROLES = ["Barchasi", "Fighter", "Assassin", "Mage", "Marksman", "Tank", "Support"];
+    const ROLE_COLORS = {
+      Fighter: "#f97316",
+      Assassin: "#f43f5e",
+      Mage: "#a855f7",
+      Marksman: "#fbbf24",
+      Tank: "#38bdf8",
+      Support: "#34d399"
+    };
+
+    // Rol bo'yicha standart meta build va emblema
+    const DEFAULT_BUILDS = {
+      Fighter: {
+        items: ["Tough Boots", "War Axe", "Hunter Strike", "Oracle", "Dominance Ice", "Immortality"],
+        emblem: "Fighter Emblem • Thrill / Festival of Blood / Brave Smite",
+        spell: "Vengeance / Flicker"
+      },
+      Assassin: {
+        items: ["Tough Boots", "Blade of the Heptaseas", "Hunter Strike", "Malefic Roar", "Blade of Despair", "Immortality"],
+        emblem: "Assassin Emblem • Rupture / Seasoned Hunter / Lethal Ignition",
+        spell: "Retribution"
+      },
+      Mage: {
+        items: ["Arcane Boots", "Lightning Truncheon", "Glowing Wand", "Divine Glaive", "Holy Crystal", "Winter Crown"],
+        emblem: "Mage Emblem • Inspire / Bargain Hunter / Lethal Ignition",
+        spell: "Flicker / Flameshot"
+      },
+      Marksman: {
+        items: ["Swift Boots", "Haas's Claws", "Berserker's Fury", "Windtalker", "Malefic Roar", "Wind of Nature"],
+        emblem: "Marksman Emblem • Swift / Weapons Master / Weakness Finder",
+        spell: "Flicker / Inspire"
+      },
+      Tank: {
+        items: ["Tough Boots", "Dominance Ice", "Athena's Shield", "Antique Cuirass", "Blade Armor", "Immortality"],
+        emblem: "Tank Emblem • Firmness / Tenacity / Concussive Blast",
+        spell: "Flicker / Vengeance"
+      },
+      Support: {
+        items: ["Demon Shoes", "Flask of the Oasis", "Dominance Ice", "Fleeting Time", "Athena's Shield", "Immortality"],
+        emblem: "Support Emblem • Agility / Pull Yourself Together / Focusing Mark",
+        spell: "Flicker / Revitalize"
+      }
+    };
+
+    // Mashhur geroylar uchun maxsus build & emblema
+    const CUSTOM_BUILDS = {
+      yu_zhong: {
+        items: ["Tough Boots", "War Axe", "Hunter Strike", "Oracle", "Queen's Wings", "Immortality"],
+        emblem: "Fighter Emblem • Rupture / Festival of Blood / Brave Smite",
+        spell: "Petrify"
+      },
+      paquito: {
+        items: ["Tough Boots", "Hunter Strike", "Blade of the Heptaseas", "Malefic Roar", "Brute Force Breastplate", "Immortality"],
+        emblem: "Assassin Emblem • Rupture / Master Assassin / Lethal Ignition",
+        spell: "Flicker / Retribution"
+      },
+      dyrroth: {
+        items: ["Tough Boots", "Hunter Strike", "Blade of the Heptaseas", "Malefic Roar", "Antique Cuirass", "Immortality"],
+        emblem: "Assassin Emblem • Thrill / Master Assassin / Killing Spree",
+        spell: "Petrify / Flicker"
+      },
+      hayabusa: {
+        items: ["Tough Boots", "Sky Piercer
