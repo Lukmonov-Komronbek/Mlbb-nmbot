@@ -1,0 +1,2501 @@
+{
+  "aamon": {
+    "name": "Aamon",
+    "role": "Assassin",
+    "aliases": [
+      "aamon",
+      "amon",
+      "амон",
+      "аамон"
+    ],
+    "counters": [
+      "Saber — ko‘rinmas bo‘lguncha ultasi bilan oladi.",
+      "Khufra — yaqinlashishini to‘xtatadi.",
+      "Kaja — Suppress bilan to‘xtatadi."
+    ],
+    "items": [
+      "Radiant Armor",
+      "Athena's Shield",
+      "Winter Crown"
+    ],
+    "tip": "Ko‘rinmas (camouflage) paytida AoE skillar bilan uni ochib tashlash mumkin."
+  },
+  "akai": {
+    "name": "Akai",
+    "role": "Tank",
+    "aliases": [
+      "akai",
+      "akay",
+      "акай",
+      "акаи"
+    ],
+    "counters": [
+      "Diggie — ultasi bilan devorga qisishini bekor qiladi.",
+      "Valir — itarib yuborib, ultasini buzadi.",
+      "Karrie — true damage bilan tez eritadi."
+    ],
+    "items": [
+      "Tough Boots",
+      "Purify (spell)",
+      "Dominance Ice"
+    ],
+    "tip": "Akai atrofida devorlarga yaqin turmang."
+  },
+  "aldous": {
+    "name": "Aldous",
+    "role": "Fighter",
+    "aliases": [
+      "aldous",
+      "aldos",
+      "алдоус",
+      "алдос"
+    ],
+    "counters": [
+      "Lunox — ultasi bilan zarbasidan qochadi.",
+      "Masha — qalin HP bilan zarbasini ko‘taradi.",
+      "Akai — uchib kelishi bilan devorga qisadi."
+    ],
+    "items": [
+      "Wind of Nature",
+      "Winter Crown",
+      "Twilight Armor"
+    ],
+    "tip": "Erta o‘yinda stek yig‘ishiga yo‘l qo‘ymang."
+  },
+  "alice": {
+    "name": "Alice",
+    "role": "Mage",
+    "aliases": [
+      "alice",
+      "alisa",
+      "алиса"
+    ],
+    "counters": [
+      "Baxia — jon tiklashini 50% ga kamaytiradi.",
+      "Dyrroth — zirhini kesib tez o‘ldiradi.",
+      "Karrie — true damage bilan eritadi."
+    ],
+    "items": [
+      "Dominance Ice",
+      "Sea Halberd",
+      "Radiant Armor"
+    ],
+    "tip": "Unutmaylik: Alicega qarshi albatta anti-heal predmet oling."
+  },
+  "alpha": {
+    "name": "Alpha",
+    "role": "Fighter",
+    "aliases": [
+      "alpha",
+      "alfa",
+      "альфа"
+    ],
+    "counters": [
+      "Baxia — jon tiklashini kamaytiradi.",
+      "Valir — yaqinlashtirmasdan itaradi.",
+      "Dyrroth — 1v1 da ustunlik qiladi."
+    ],
+    "items": [
+      "Dominance Ice",
+      "Sea Halberd",
+      "Antique Cuirass"
+    ],
+    "tip": "Uning true damage passivkasidan qochish uchun qisqa zarbalar berib uzoqlashing."
+  },
+  "alucard": {
+    "name": "Alucard",
+    "role": "Fighter",
+    "aliases": [
+      "alucard",
+      "alukard",
+      "алукард"
+    ],
+    "counters": [
+      "Khufra — sakrashlarini to‘xtatadi.",
+      "Baxia — vampirizmini kesadi.",
+      "Franco — ultasi bilan qotiradi."
+    ],
+    "items": [
+      "Dominance Ice",
+      "Antique Cuirass",
+      "Sea Halberd"
+    ],
+    "tip": "Erta o‘yinda CC (stun) saqlab turing — nazoratga juda zaif."
+  },
+  "angela": {
+    "name": "Angela",
+    "role": "Support",
+    "aliases": [
+      "angela",
+      "anjela",
+      "ангела"
+    ],
+    "counters": [
+      "Baxia — qalqon va jon tiklashini kamaytiradi.",
+      "Esmeralda — ultasi bergan qalqonni yutadi.",
+      "Hayabusa — Angelaning o‘zini tez yo‘q qiladi."
+    ],
+    "items": [
+      "Dominance Ice",
+      "Sea Halberd",
+      "Glowing Wand"
+    ],
+    "tip": "Angela kirgan geroyga qarshi anti-heal predmet oling."
+  },
+  "argus": {
+    "name": "Argus",
+    "role": "Fighter",
+    "aliases": [
+      "argus",
+      "аргус"
+    ],
+    "counters": [
+      "Valir — ultasi paytida uzoqlashtirib turadi.",
+      "Akai — ultasi bilan devorga qisib vaqtini o‘tkazadi.",
+      "Franco — Suppress bilan ultasini bekor qiladi."
+    ],
+    "items": [
+      "Dominance Ice",
+      "Wind of Nature",
+      "Winter Crown"
+    ],
+    "tip": "Ultasi (o‘lmaslik) yonganda jang qilmang, tugashini kuting."
+  },
+  "arlott": {
+    "name": "Arlott",
+    "role": "Fighter",
+    "aliases": [
+      "arlott",
+      "arlot",
+      "арлотт"
+    ],
+    "counters": [
+      "Minsitthar — ultasi ichida sakray olmaydi.",
+      "Phoveus — ko‘p dash qilgani uchun qiynaladi.",
+      "Khufra — harakatlarini to‘xtatadi."
+    ],
+    "items": [
+      "Antique Cuirass",
+      "Dominance Ice",
+      "Tough Boots"
+    ],
+    "tip": "Ustida ko‘z belgisi (mark) tushsa, tezda uzoqlashing."
+  },
+  "atlas": {
+    "name": "Atlas",
+    "role": "Tank",
+    "aliases": [
+      "atlas",
+      "атлас"
+    ],
+    "counters": [
+      "Diggie — ultasini butunlay foydasiz qilib qo‘yadi.",
+      "Valir — sakraganda itarib yuboradi.",
+      "Chou — 2-skilli bilan nazoratdan chiqadi."
+    ],
+    "items": [
+      "Tough Boots",
+      "Purify (spell)",
+      "Athena's Shield"
+    ],
+    "tip": "Jangda bir-biringizga juda yaqin turmang."
+  },
+  "aulus": {
+    "name": "Aulus",
+    "role": "Fighter",
+    "aliases": [
+      "aulus",
+      "аулус"
+    ],
+    "counters": [
+      "Dyrroth — erta o‘yinda osongina yutadi.",
+      "Valir — yaqinlashtirmaydi.",
+      "Khufra — harakatlarini sekinlashtiradi."
+    ],
+    "items": [
+      "Dominance Ice",
+      "Antique Cuirass",
+      "Blade Armor"
+    ],
+    "tip": "12-darajaga (level 12) yetishidan oldin o‘yinni tezlatib bosim o‘tkazing."
+  },
+  "aurora": {
+    "name": "Aurora",
+    "role": "Mage",
+    "aliases": [
+      "aurora",
+      "avrora",
+      "аврора"
+    ],
+    "counters": [
+      "Diggie — muzlatish (freeze) nazoratini bekor qiladi.",
+      "Hayabusa — tez yaqinlashib oladi.",
+      "Lancelot — 2-skilli bilan muzdan qochadi."
+    ],
+    "items": [
+      "Athena's Shield",
+      "Tough Boots",
+      "Winter Crown"
+    ],
+    "tip": "Passivkasi (muz qalqoni) bor paytda hamma skillaringizni sarflamang."
+  },
+  "badang": {
+    "name": "Badang",
+    "role": "Fighter",
+    "aliases": [
+      "badang",
+      "баданг"
+    ],
+    "counters": [
+      "Diggie — ultasidan qutqaradi.",
+      "Chou — 2-skilli bilan devordan chiqib ketadi.",
+      "Benedetta — 2-skilli bilan stunidan qochadi."
+    ],
+    "items": [
+      "Antique Cuirass",
+      "Tough Boots",
+      "Purify (spell)"
+    ],
+    "tip": "Devorlar yonida turmang, Badang sizni devorga qisib kombo beradi."
+  },
+  "balmond": {
+    "name": "Balmond",
+    "role": "Fighter",
+    "aliases": [
+      "balmond",
+      "балмонд"
+    ],
+    "counters": [
+      "Dyrroth — 1v1 da osongina yutadi.",
+      "X.Borg — masofadan true damage bilan qiynaydi.",
+      "Karrie — qalin HP sini tez eritadi."
+    ],
+    "items": [
+      "Dominance Ice",
+      "Sea Halberd",
+      "Glowing Wand"
+    ],
+    "tip": "HP ingiz kam qolganda ultasidan (execute) ehtiyot bo‘ling."
+  },
+  "bane": {
+    "name": "Bane",
+    "role": "Fighter",
+    "aliases": [
+      "bane",
+      "beyn",
+      "бейн"
+    ],
+    "counters": [
+      "Chou — yaqinlashib kombo bilan yo‘q qiladi.",
+      "Saber — bir kombo bilan oladi.",
+      "Hayabusa — orqasidan tez hujum qiladi."
+    ],
+    "items": [
+      "Dominance Ice",
+      "Athena's Shield",
+      "Antique Cuirass"
+    ],
+    "tip": "To‘g‘ri chiziqda turmang, ultasidagi akulalar uzoqqa ketadi."
+  },
+  "barats": {
+    "name": "Barats",
+    "role": "Tank",
+    "aliases": [
+      "barats",
+      "баратс"
+    ],
+    "counters": [
+      "Karrie — true damage bilan tez eritadi.",
+      "X.Borg — masofadan bosim o‘tkazadi.",
+      "Lunox — qalin tanklarga qarshi juda kuchli."
+    ],
+    "items": [
+      "Dominance Ice",
+      "Sea Halberd",
+      "Purify (spell)"
+    ],
+    "tip": "Steklari kamaygan paytda hujum qiling — kichrayganda kuchsiz bo‘ladi."
+  },
+  "baxia": {
+    "name": "Baxia",
+    "role": "Tank",
+    "aliases": [
+      "baxia",
+      "baksiya",
+      "баксия"
+    ],
+    "counters": [
+      "Karrie — true damage bilan tez yo‘q qiladi.",
+      "Valir — 2-skilli bilan itarib yuboradi.",
+      "Diggie — sekinlashtirishlarini bekor qiladi."
+    ],
+    "items": [
+      "Radiant Armor",
+      "Tough Boots",
+      "Malefic Roar"
+    ],
+    "tip": "O‘rmon (jungle) da aylanishini kuting va minionlar ortida yuring."
+  },
+  "beatrix": {
+    "name": "Beatrix",
+    "role": "Marksman",
+    "aliases": [
+      "beatrix",
+      "beatris",
+      "беатрис"
+    ],
+    "counters": [
+      "Hayabusa — tez yaqinlashib yo‘q qiladi.",
+      "Saber — butazor ichidan oladi.",
+      "Natalia — ko‘rinmas bo‘lib hujum qiladi."
+    ],
+    "items": [
+      "Blade Armor",
+      "Antique Cuirass",
+      "Wind of Nature"
+    ],
+    "tip": "Snayper va granatomyot ultalaridan yon tomonga qoching."
+  },
+  "belerick": {
+    "name": "Belerick",
+    "role": "Tank",
+    "aliases": [
+      "belerick",
+      "belerik",
+      "белерик"
+    ],
+    "counters": [
+      "Karrie — true damage bilan qalin HP sini eritadi.",
+      "Dyrroth — zirhini kesib katta zarar beradi.",
+      "X.Borg — masofadan qiynaydi."
+    ],
+    "items": [
+      "Glowing Wand",
+      "Sea Halberd",
+      "Radiant Armor"
+    ],
+    "tip": "Tez uradigan Marksmanlar (Miya, Claude) unga qarshi o‘zini o‘zi o‘ldirib qo‘yadi."
+  },
+  "benedetta": {
+    "name": "Benedetta",
+    "role": "Assassin",
+    "aliases": [
+      "benedetta",
+      "benedeta",
+      "бенедетта"
+    ],
+    "counters": [
+      "Phoveus — har sakraganda ultasi ishlaydi.",
+      "Minsitthar — ultasi ichida dash qila olmaydi.",
+      "Khufra — harakatlarini to‘xtatadi."
+    ],
+    "items": [
+      "Antique Cuirass",
+      "Dominance Ice",
+      "Winter Crown"
+    ],
+    "tip": "2-skilli (qalqon/immunitet) o‘tib ketgach stun bering."
+  },
+  "brody": {
+    "name": "Brody",
+    "role": "Marksman",
+    "aliases": [
+      "brody",
+      "brodi",
+      "броди"
+    ],
+    "counters": [
+      "Hayabusa — tez yaqinlashib ultasini beradi.",
+      "Karrie — tez hujumi bilan ustunlik qiladi.",
+      "Natalia — ko‘rinmas bo‘lib qiynaydi."
+    ],
+    "items": [
+      "Antique Cuirass",
+      "Dominance Ice",
+      "Wind of Nature"
+    ],
+    "tip": "Uning 4 ta belgisi (mark) yig‘ilmasdan jangdan chiqing."
+  },
+  "bruno": {
+    "name": "Bruno",
+    "role": "Marksman",
+    "aliases": [
+      "bruno",
+      "бруно"
+    ],
+    "counters": [
+      "Belerick — tanqidiy zarbalarini o‘ziga qaytaradi.",
+      "Hayabusa — bir kombo bilan yo‘q qiladi.",
+      "Saber — butazordan chiqib oladi."
+    ],
+    "items": [
+      "Blade Armor",
+      "Dominance Ice",
+      "Wind of Nature"
+    ],
+    "tip": "Ultasi (to‘pi) jamoangiz orasida sakramasligi uchun tarqalib turing."
+  },
+  "carmilla": {
+    "name": "Carmilla",
+    "role": "Support",
+    "aliases": [
+      "carmilla",
+      "karmilla",
+      "кармилла"
+    ],
+    "counters": [
+      "Diggie — ultasi (zarar bo‘lish) bog‘lanishini bekor qiladi.",
+      "Valir — yaqinlashtirmaydi.",
+      "Baxia — jon tiklashini kamaytiradi."
+    ],
+    "items": [
+      "Dominance Ice",
+      "Purify (spell)",
+      "Radiant Armor"
+    ],
+    "tip": "Ultasi tegsa, jamoadoshlaringizdan uzoqlashing."
+  },
+  "cecilion": {
+    "name": "Cecilion",
+    "role": "Mage",
+    "aliases": [
+      "cecilion",
+      "sesilion",
+      "сесилион"
+    ],
+    "counters": [
+      "Hayabusa — yaqin masofada tez yo‘q qiladi.",
+      "Fanny — uzoq masofani bir zumda yengadi.",
+      "Ling — yaqinlashib qochishga qo‘ymaydi."
+    ],
+    "items": [
+      "Athena's Shield",
+      "Radiant Armor",
+      "Winter Crown"
+    ],
+    "tip": "O‘yinni kech (late game) bosqichga cho‘zmang, erta bosim o‘tkazing."
+  },
+  "change": {
+    "name": "Chang'e",
+    "role": "Mage",
+    "aliases": [
+      "chang'e",
+      "change",
+      "chane",
+      "чанъэ",
+      "чане"
+    ],
+    "counters": [
+      "Lolita — qalqoni bilan ultasini qaytaradi!",
+      "Hayabusa — tez yaqinlashadi.",
+      "Radiant Armor — zararini keskin kamaytiradi."
+    ],
+    "items": [
+      "Radiant Armor",
+      "Athena's Shield",
+      "Tough Boots"
+    ],
+    "tip": "Qalqoni bor paytda tezligini oshiradi, stun bilan to‘xtating."
+  },
+  "chip": {
+    "name": "Chip",
+    "role": "Support",
+    "aliases": [
+      "chip",
+      "чип"
+    ],
+    "counters": [
+      "Tigreal / Atlas — portalidan chiqqan raqiblarni birga ushlaydi.",
+      "Vexana — portalga ultasini beradi.",
+      "Diggie — CC larini bekor qiladi."
+    ],
+    "items": [
+      "Dominance Ice",
+      "Tough Boots",
+      "Immortality"
+    ],
+    "tip": "Portal ochilganda uning ichiga AoE skillar tayyorlab turing."
+  },
+  "chou": {
+    "name": "Chou",
+    "role": "Fighter",
+    "aliases": [
+      "chou",
+      "чоу",
+      "шу"
+    ],
+    "counters": [
+      "Phoveus — dashlari tufayli ustunlik qiladi.",
+      "Diggie — ultasini bekor qiladi.",
+      "Minsitthar — ultasi ichida sakray olmaydi."
+    ],
+    "items": [
+      "Antique Cuirass",
+      "Tough Boots",
+      "Immortality"
+    ],
+    "tip": "Erta o‘yinda minorangizga yaqin turing."
+  },
+  "cici": {
+    "name": "Cici",
+    "role": "Fighter",
+    "aliases": [
+      "cici",
+      "sisi",
+      "чичи"
+    ],
+    "counters": [
+      "Saber — bir kombo bilan yo‘q qiladi.",
+      "Hayabusa — tez ushlab oladi.",
+      "Khufra — sakrashini to‘xtatadi."
+    ],
+    "items": [
+      "Dominance Ice",
+      "Sea Halberd",
+      "Antique Cuirass"
+    ],
+    "tip": "Yaqin masofali tank/fighter bilan unga yopishib olish qiyin, masofaviy geroy oling."
+  },
+  "claude": {
+    "name": "Claude",
+    "role": "Marksman",
+    "aliases": [
+      "claude",
+      "klaud",
+      "клауд"
+    ],
+    "counters": [
+      "Belerick — ultasi paytida Claude o‘zini o‘zi o‘ldiradi.",
+      "Khufra — 2-skilli (teleportsiya) ni to‘xtatadi.",
+      "Saber — ultasini boshlashiga qo‘ymaydi."
+    ],
+    "items": [
+      "Blade Armor",
+      "Dominance Ice",
+      "Winter Crown"
+    ],
+    "tip": "Ultasi yonganda Winter Crown bosing yoki stun bilan to‘xtating."
+  },
+  "clint": {
+    "name": "Clint",
+    "role": "Marksman",
+    "aliases": [
+      "clint",
+      "klint",
+      "клинт"
+    ],
+    "counters": [
+      "Hayabusa — bir kombo bilan oladi.",
+      "Brody — erta o‘yinda ustunlik qiladi.",
+      "Lolita — skillarini qaytaradi."
+    ],
+    "items": [
+      "Antique Cuirass",
+      "Blade Armor",
+      "Wind of Nature"
+    ],
+    "tip": "Skill ishlatgandan keyingi passiv zarbasidan ehtiyot bo‘ling."
+  },
+  "cyclops": {
+    "name": "Cyclops",
+    "role": "Mage",
+    "aliases": [
+      "cyclops",
+      "siklops",
+      "циклоп"
+    ],
+    "counters": [
+      "Lolita — qalqoni bilan hamma sharlarini qaytaradi.",
+      "Gusion — bir kombo bilan yo‘q qiladi.",
+      "Hayabusa — ultasidan soyasi bilan qochadi."
+    ],
+    "items": [
+      "Radiant Armor",
+      "Athena's Shield",
+      "Winter Crown"
+    ],
+    "tip": "Ultasi (katta shar) tegsa, tezda jamoangiz yoniga qoching."
+  },
+  "diggie": {
+    "name": "Diggie",
+    "role": "Support",
+    "aliases": [
+      "diggie",
+      "diggi",
+      "дигги"
+    ],
+    "counters": [
+      "Hilda — butazorlarda uni tez topib o‘ldiradi.",
+      "Natalia — osongina ovlaydi.",
+      "Kaja — Suppress bilan ultasini bloklaydi."
+    ],
+    "items": [
+      "Athena's Shield",
+      "Radiant Armor",
+      "Dominance Ice"
+    ],
+    "tip": "Diggie bor bo‘lsa, Tigreal/Atlas kabi CC tanklarni olmagan ma’qul."
+  },
+  "dyrroth": {
+    "name": "Dyrroth",
+    "role": "Fighter",
+    "aliases": [
+      "dyrroth",
+      "dirot",
+      "дирот",
+      "дыррот"
+    ],
+    "counters": [
+      "Argus — ultasi paytida o‘lmaydi.",
+      "Guinevere — tezda havoga ko‘tarib yo‘q qiladi.",
+      "Minsitthar — 2-skillini bloklaydi."
+    ],
+    "items": [
+      "Dominance Ice",
+      "Antique Cuirass",
+      "Wind of Nature"
+    ],
+    "tip": "2-skilli (zirh sindirishi) o‘tib ketgach hujum qiling."
+  },
+  "edith": {
+    "name": "Edith",
+    "role": "Tank",
+    "aliases": [
+      "edith",
+      "edit",
+      "эдит"
+    ],
+    "counters": [
+      "Dyrroth — zirhini sindirib tez eritadi.",
+      "Karrie — true damage bilan qiynaydi.",
+      "Diggie — nazoratlarini bekor qiladi."
+    ],
+    "items": [
+      "Dominance Ice",
+      "Radiant Armor",
+      "Blade Armor"
+    ],
+    "tip": "Ultasini bosib Marksman bo‘lganda o‘ta xavfli — shu paytda uzoqlashing."
+  },
+  "esmeralda": {
+    "name": "Esmeralda",
+    "role": "Tank",
+    "aliases": [
+      "esmeralda",
+      "esma",
+      "эсмеральда"
+    ],
+    "counters": [
+      "Dyrroth — zirhini kesib katta zarar beradi.",
+      "Baxia — jon tiklashini 50% kamaytiradi.",
+      "Karrie — true damage bilan eritadi."
+    ],
+    "items": [
+      "Dominance Ice",
+      "Sea Halberd",
+      "Glowing Wand"
+    ],
+    "tip": "Qalqon beradigan geroylarni (Hanabi, Angela) unga qarshi olmang."
+  },
+  "estes": {
+    "name": "Estes",
+    "role": "Support",
+    "aliases": [
+      "estes",
+      "эстес"
+    ],
+    "counters": [
+      "Baxia — jon tiklashini keskin kamaytiradi!",
+      "Luo Yi — to‘planib turgan jamoani yo‘q qiladi.",
+      "Atlas / Tigreal — hamma jamoasini birga ushlaydi."
+    ],
+    "items": [
+      "Dominance Ice",
+      "Sea Halberd",
+      "Glowing Wand"
+    ],
+    "tip": "Anti-heal predmetlarni (Dominance Ice, Sea Halberd, Glowing Wand) eng birinchi oling."
+  },
+  "eudora": {
+    "name": "Eudora",
+    "role": "Mage",
+    "aliases": [
+      "eudora",
+      "evdora",
+      "эвдора"
+    ],
+    "counters": [
+      "Athena's Shield — kombosini deyarli zararsiz qiladi.",
+      "Diggie — stunini bekor qiladi.",
+      "Benedetta — 2-skilli bilan stunini qaytaradi."
+    ],
+    "items": [
+      "Athena's Shield",
+      "Tough Boots",
+      "Winter Crown"
+    ],
+    "tip": "Butazorlarga (kustlarga) yakka o‘zingiz kirmang."
+  },
+  "fanny": {
+    "name": "Fanny",
+    "role": "Assassin",
+    "aliases": [
+      "fanny",
+      "fanni",
+      "фанни",
+      "фани"
+    ],
+    "counters": [
+      "Khufra — troslarini (kabelini) uzib qo‘yadi.",
+      "Franco — ultasi bilan qotiradi.",
+      "Saber — bir kombo bilan yo‘q qiladi."
+    ],
+    "items": [
+      "Antique Cuirass",
+      "Wind of Nature",
+      "Winter Crown"
+    ],
+    "tip": "Moviy Baffini (Blue Buff) olib qo‘ysangiz kuchsizlanadi."
+  },
+  "faramis": {
+    "name": "Faramis",
+    "role": "Support",
+    "aliases": [
+      "faramis",
+      "фарамис"
+    ],
+    "counters": [
+      "Valentina — Faramisning ultasini o‘ziga o‘g‘irlaydi.",
+      "Akai — ultasidan raqiblarni itarib chiqaradi.",
+      "Luo Yi — jamoasini birga to‘planganda yo‘q qiladi."
+    ],
+    "items": [
+      "Dominance Ice",
+      "Radiant Armor",
+      "Sea Halberd"
+    ],
+    "tip": "Ultasini bosganda jangdan orqaga chekining, tugashini kuting."
+  },
+  "floryn": {
+    "name": "Floryn",
+    "role": "Support",
+    "aliases": [
+      "floryn",
+      "florin",
+      "флорин"
+    ],
+    "counters": [
+      "Hayabusa / Ling — orqadagi Florynni tez oladi.",
+      "Saber — bir kombo bilan yo‘q qiladi.",
+      "Baxia — jon tiklashini kamaytiradi."
+    ],
+    "items": [
+      "Dominance Ice",
+      "Sea Halberd",
+      "Glowing Wand"
+    ],
+    "tip": "Florynning ultasi anti-healni vaqtincha o‘chiradi — ehtiyot bo‘ling."
+  },
+  "franco": {
+    "name": "Franco",
+    "role": "Tank",
+    "aliases": [
+      "franco",
+      "franko",
+      "франко",
+      "франк"
+    ],
+    "counters": [
+      "Diggie — boshqa CC lardan qutqaradi.",
+      "Tigreal — o‘zi ilmog‘iga tushib ultasini beradi.",
+      "Wanwan — 2-skilli bilan qochadi."
+    ],
+    "items": [
+      "Tough Boots",
+      "Immortality",
+      "Antique Cuirass"
+    ],
+    "tip": "Minionlar ortida yuring va to‘g‘ri chiziq bo‘ylab harakatlanmang."
+  },
+  "fredrinn": {
+    "name": "Fredrinn",
+    "role": "Tank",
+    "aliases": [
+      "fredrinn",
+      "fredrin",
+      "фредрин"
+    ],
+    "counters": [
+      "Karrie — true damage bilan tez eritadi.",
+      "Valir — yaqinlashtirmaydi.",
+      "X.Borg — masofadan bosim o‘tkazadi."
+    ],
+    "items": [
+      "Dominance Ice",
+      "Sea Halberd",
+      "Glowing Wand"
+    ],
+    "tip": "HP si kamayib kulrang chiziq ko‘payganda ultasidan (katta zarba) ehtiyot bo‘ling."
+  },
+  "freya": {
+    "name": "Freya",
+    "role": "Fighter",
+    "aliases": [
+      "freya",
+      "freya",
+      "фрейя"
+    ],
+    "counters": [
+      "Esmeralda — qalqonlarini yutib oladi.",
+      "Phoveus — sakrashlaridan ultasi ochiladi.",
+      "Minsitthar — ultasi ichida sakray olmaydi."
+    ],
+    "items": [
+      "Dominance Ice",
+      "Antique Cuirass",
+      "Wind of Nature"
+    ],
+    "tip": "Ultasi yonganda 1v1 jang qilmang."
+  },
+  "gatotkaca": {
+    "name": "Gatotkaca",
+    "role": "Tank",
+    "aliases": [
+      "gatotkaca",
+      "gatot",
+      "гатоткача",
+      "гатот"
+    ],
+    "counters": [
+      "Karrie — true damage bilan tez eritadi.",
+      "Diggie — ultasi va tauntini bekor qiladi.",
+      "Lunox — sehrli zarar bilan qiynaydi."
+    ],
+    "items": [
+      "Dominance Ice",
+      "Radiant Armor",
+      "Sea Halberd"
+    ],
+    "tip": "Ultasining doirasi yerga tushganda chetga qochishga ulguring."
+  },
+  "gloo": {
+    "name": "Gloo",
+    "role": "Tank",
+    "aliases": [
+      "gloo",
+      "glu",
+      "глу"
+    ],
+    "counters": [
+      "Vexana — passivkasi bilan Glooning bo‘laklarini portlatadi!",
+      "Faramis — 2-skilli bilan katta zarar beradi.",
+      "Dyrroth — zirhini kesadi."
+    ],
+    "items": [
+      "Dominance Ice",
+      "Sea Halberd",
+      "Radiant Armor"
+    ],
+    "tip": "Boshiga minib olganda o‘z minorangiz (turret) ichiga kiring."
+  },
+  "gord": {
+    "name": "Gord",
+    "role": "Mage",
+    "aliases": [
+      "gord",
+      "горд"
+    ],
+    "counters": [
+      "Hayabusa / Ling — orqasiga o‘tib tez oladi.",
+      "Chou — ultasini buzadi.",
+      "Lolita — 1-skillini qaytaradi."
+    ],
+    "items": [
+      "Radiant Armor",
+      "Athena's Shield",
+      "Tough Boots"
+    ],
+    "tip": "Ultasi (lazer) paytida Gord joyida qotadi — orqasidan hujum qiling."
+  },
+  "granger": {
+    "name": "Granger",
+    "role": "Marksman",
+    "aliases": [
+      "granger",
+      "grenjer",
+      "грейнджер"
+    ],
+    "counters": [
+      "Lolita — o‘qlarini qaytaradi.",
+      "Hayabusa — bir kombo bilan oladi.",
+      "Chou — yaqinlashib yo‘q qiladi."
+    ],
+    "items": [
+      "Antique Cuirass",
+      "Blade Armor",
+      "Wind of Nature"
+    ],
+    "tip": "1-skilli o‘qlari tugashini kuting."
+  },
+  "grock": {
+    "name": "Grock",
+    "role": "Tank",
+    "aliases": [
+      "grock",
+      "grok",
+      "грок"
+    ],
+    "counters": [
+      "Karrie — qalin zirhini true damage bilan eritadi.",
+      "Lunox — sehrli zarar bilan qiynaydi.",
+      "Valir — itarib yuboradi."
+    ],
+    "items": [
+      "Antique Cuirass",
+      "Malefic Roar",
+      "Divine Glaive"
+    ],
+    "tip": "Devorlar yonida turmang, Grock sizni devorga urib stun beradi."
+  },
+  "guinevere": {
+    "name": "Guinevere",
+    "role": "Fighter",
+    "aliases": [
+      "guinevere",
+      "gvina",
+      "гвиневра"
+    ],
+    "counters": [
+      "Diggie — havoga ko‘tarishini bekor qiladi.",
+      "Wanwan — 2-skilli bilan kombosidan chiqadi.",
+      "Minsitthar — sakrashini to‘xtatadi."
+    ],
+    "items": [
+      "Athena's Shield",
+      "Tough Boots",
+      "Purify (spell)"
+    ],
+    "tip": "Butazorlardan ehtiyot bo‘ling, 2-skilli tushsa darrov Purify bosing."
+  },
+  "gusion": {
+    "name": "Gusion",
+    "role": "Assassin",
+    "aliases": [
+      "gusion",
+      "gushon",
+      "гусион",
+      "гусь"
+    ],
+    "counters": [
+      "Minsitthar — sakrashini to‘xtatadi.",
+      "Khufra — kombinatsiyasini buzadi.",
+      "Lolita — pichoqlarini qaytaradi."
+    ],
+    "items": [
+      "Athena's Shield",
+      "Radiant Armor",
+      "Winter Crown"
+    ],
+    "tip": "Pichoqlari tegsa, yon tomonga qoching."
+  },
+  "hanabi": {
+    "name": "Hanabi",
+    "role": "Marksman",
+    "aliases": [
+      "hanabi",
+      "xanabi",
+      "ханаби"
+    ],
+    "counters": [
+      "Esmeralda — qalqonlarini o‘ziga yutadi.",
+      "Hayabusa — bir zumda yo‘q qiladi.",
+      "Saber — butazordan chiqib oladi."
+    ],
+    "items": [
+      "Blade Armor",
+      "Dominance Ice",
+      "Wind of Nature"
+    ],
+    "tip": "Minionlar va jamoadoshlaringiz yonida turmang — zarbasi sakrab hammaga tegadi."
+  },
+  "hanzo": {
+    "name": "Hanzo",
+    "role": "Assassin",
+    "aliases": [
+      "hanzo",
+      "xanzo",
+      "ханзо"
+    ],
+    "counters": [
+      "Natalia — asl tanasini topib o‘ldiradi.",
+      "Ling / Fanny — uzoqdan asl tanasiga tez yetib boradi.",
+      "Hayabusa — soyasi bilan qochadi."
+    ],
+    "items": [
+      "Wind of Nature",
+      "Winter Crown",
+      "Antique Cuirass"
+    ],
+    "tip": "Soyasi kelganda jang qilmasdan, uning asl tanasi turgan butazorni qidiring."
+  },
+  "harith": {
+    "name": "Harith",
+    "role": "Mage",
+    "aliases": [
+      "harith",
+      "xarit",
+      "харит"
+    ],
+    "counters": [
+      "Phoveus — har sakraganda ultasi ishlaydi.",
+      "Minsitthar — ultasi ichida sakray olmaydi.",
+      "Esmeralda — qalqonini yutadi."
+    ],
+    "items": [
+      "Radiant Armor",
+      "Dominance Ice",
+      "Athena's Shield"
+    ],
+    "tip": "Ultasining (xoch shaklidagi maydon) ichida u bilan jang qilmang."
+  },
+  "harley": {
+    "name": "Harley",
+    "role": "Assassin",
+    "aliases": [
+      "harley",
+      "xarli",
+      "харли"
+    ],
+    "counters": [
+      "Lolita — qalqoni bilan kartalarini qaytaradi.",
+      "Hayabusa — ultasidan soyasi bilan qochadi.",
+      "Winter Crown — ultasi portlashini to‘sadi."
+    ],
+    "items": [
+      "Radiant Armor",
+      "Athena's Shield",
+      "Winter Crown"
+    ],
+    "tip": "Ultasi (halqa) tushsa, kartalari tegmasligi uchun minionlar ortiga o‘ting."
+  },
+  "hayabusa": {
+    "name": "Hayabusa",
+    "role": "Assassin",
+    "aliases": [
+      "hayabusa",
+      "xayabusa",
+      "хаябуса",
+      "хая"
+    ],
+    "counters": [
+      "Saber — soyasidan chiqishi bilan ultasini beradi.",
+      "Khufra — soyalarga sakrashini to‘xtatadi.",
+      "Minsitthar — soyasiga sakray olmaydi."
+    ],
+    "items": [
+      "Wind of Nature",
+      "Winter Crown",
+      "Antique Cuirass"
+    ],
+    "tip": "Ultasini bosganda minionlar yonida turing — zarar bo‘linadi."
+  },
+  "helcurt": {
+    "name": "Helcurt",
+    "role": "Assassin",
+    "aliases": [
+      "helcurt",
+      "xelkurt",
+      "хелкарт"
+    ],
+    "counters": [
+      "Hylos — ko‘rinib ketishini ta’minlaydi.",
+      "Khufra — sakrashini to‘xtatadi.",
+      "Saber — yaqinlashganida ultasi bilan oladi."
+    ],
+    "items": [
+      "Antique Cuirass",
+      "Wind of Nature",
+      "Winter Crown"
+    ],
+    "tip": "Xarita qorayganda (ultasi) jamoadoshlaringiz yoniga yig‘iling."
+  },
+  "hilda": {
+    "name": "Hilda",
+    "role": "Fighter",
+    "aliases": [
+      "hilda",
+      "xilda",
+      "хильда"
+    ],
+    "counters": [
+      "Dyrroth — 1v1 da ustunlik qiladi.",
+      "Valir — itarib yuboradi.",
+      "Karrie — qalin HP sini eritadi."
+    ],
+    "items": [
+      "Dominance Ice",
+      "Sea Halberd",
+      "Antique Cuirass"
+    ],
+    "tip": "Butazorlar ichida Hilda bilan jang qilmang — u yerda jon tiklaydi."
+  },
+  "hylos": {
+    "name": "Hylos",
+    "role": "Tank",
+    "aliases": [
+      "hylos",
+      "xilos",
+      "хилос"
+    ],
+    "counters": [
+      "Karrie — true damage bilan tez eritadi.",
+      "Valir — yaqinlashtirmaydi.",
+      "X.Borg — masofadan true damage beradi."
+    ],
+    "items": [
+      "Dominance Ice",
+      "Glowing Wand",
+      "Sea Halberd"
+    ],
+    "tip": "Uning 2-skilli (doira) ichida uzoq qolib ketmang."
+  },
+  "irithel": {
+    "name": "Irithel",
+    "role": "Marksman",
+    "aliases": [
+      "irithel",
+      "iritel",
+      "иритель"
+    ],
+    "counters": [
+      "Belerick — zarbasini o‘ziga qaytaradi.",
+      "Hayabusa — tez yo‘q qiladi.",
+      "Saber — butazordan chiqib oladi."
+    ],
+    "items": [
+      "Blade Armor",
+      "Dominance Ice",
+      "Wind of Nature"
+    ],
+    "tip": "Kech o‘yinda (late game) juda xavfli, erta bosim o‘tkazing."
+  },
+  "ixia": {
+    "name": "Ixia",
+    "role": "Marksman",
+    "aliases": [
+      "ixia",
+      "iksiya",
+      "иксия"
+    ],
+    "counters": [
+      "Hayabusa / Ling — orqasiga o‘tib oladi.",
+      "Khufra — yaqinlashib kombosini buzadi.",
+      "Lolita — ultasini qaytaradi."
+    ],
+    "items": [
+      "Blade Armor",
+      "Antique Cuirass",
+      "Wind of Nature"
+    ],
+    "tip": "Ultasi (katta konussimon maydon) ichidan yon tomonga tez chiqib keting."
+  },
+  "jawhead": {
+    "name": "Jawhead",
+    "role": "Fighter",
+    "aliases": [
+      "jawhead",
+      "javxed",
+      "джохед"
+    ],
+    "counters": [
+      "Diggie — uloqtirishini bekor qiladi.",
+      "Valir — yaqinlashtirmaydi.",
+      "Chou — 2-skilli bilan nazoratdan chiqadi."
+    ],
+    "items": [
+      "Antique Cuirass",
+      "Tough Boots",
+      "Immortality"
+    ],
+    "tip": "2-skilli bilan orqaga uloqtirmasligi uchun masofa saqlang."
+  },
+  "johnson": {
+    "name": "Johnson",
+    "role": "Tank",
+    "aliases": [
+      "johnson",
+      "jonson",
+      "джонсон"
+    ],
+    "counters": [
+      "Diggie — urilgandagi stunni bekor qiladi.",
+      "Grock — devori bilan mashinasini to‘xtatadi.",
+      "Zhask — minorasini yo‘liga qo‘yadi."
+    ],
+    "items": [
+      "Tough Boots",
+      "Athena's Shield",
+      "Radiant Armor"
+    ],
+    "tip": "Xaritaga qarab turing — mashina ko‘rinmasa, devorlar ortida turing."
+  },
+  "joy": {
+    "name": "Joy",
+    "role": "Assassin",
+    "aliases": [
+      "joy",
+      "джой"
+    ],
+    "counters": [
+      "Phoveus — har sakraganda ultasi ishlaydi.",
+      "Minsitthar — ultasi ichida sakray olmaydi.",
+      "Khufra — dashlarini to‘xtatadi."
+    ],
+    "items": [
+      "Radiant Armor",
+      "Athena's Shield",
+      "Winter Crown"
+    ],
+    "tip": "Ritm bilan sakrab ultasini yoqqanda uzoqlashing."
+  },
+  "julian": {
+    "name": "Julian",
+    "role": "Fighter",
+    "aliases": [
+      "julian",
+      "julian",
+      "джулиан"
+    ],
+    "counters": [
+      "Diggie — ushlab turishini bekor qiladi.",
+      "Chou — 2-skilli bilan qochadi.",
+      "Athena's Shield — burst zararini kamaytiradi."
+    ],
+    "items": [
+      "Athena's Shield",
+      "Radiant Armor",
+      "Dominance Ice"
+    ],
+    "tip": "3-darajaga yetishi bilan (level 3) juda kuchli — ehtiyot bo‘ling."
+  },
+  "kadita": {
+    "name": "Kadita",
+    "role": "Mage",
+    "aliases": [
+      "kadita",
+      "кадита"
+    ],
+    "counters": [
+      "Diggie — havoga ko‘tarishini bekor qiladi.",
+      "Chou — 2-skilli bilan qochadi.",
+      "Athena's Shield — kombosidan tirik qolishga yordam beradi."
+    ],
+    "items": [
+      "Athena's Shield",
+      "Tough Boots",
+      "Winter Crown"
+    ],
+    "tip": "Butazorlardan ehtiyot bo‘ling, daryo bo‘yida yakka yurmang."
+  },
+  "kagura": {
+    "name": "Kagura",
+    "role": "Mage",
+    "aliases": [
+      "kagura",
+      "кагура"
+    ],
+    "counters": [
+      "Gusion — soyabonini ishlatishga ulgurmasdan yo‘q qiladi.",
+      "Hayabusa — bir kombo bilan o‘ldiradi.",
+      "Athena's Shield — zararini keskin kamaytiradi."
+    ],
+    "items": [
+      "Athena's Shield",
+      "Radiant Armor",
+      "Tough Boots"
+    ],
+    "tip": "Soyaboni qo‘lida bo‘lmaganda hujum qilish osonroq."
+  },
+  "kaja": {
+    "name": "Kaja",
+    "role": "Support",
+    "aliases": [
+      "kaja",
+      "kaja",
+      "кайя"
+    ],
+    "counters": [
+      "Diggie — boshqa nazoratlaridan qutqaradi.",
+      "Valir — yaqinlashtirmaydi.",
+      "Grock — 1-skilli bilan CC immunitet oladi."
+    ],
+    "items": [
+      "Athena's Shield",
+      "Immortality",
+      "Tough Boots"
+    ],
+    "tip": "Suppress ultasi Purify bilan ham yechilmaydi — Kaja yaqiniga bormang."
+  },
+  "karina": {
+    "name": "Karina",
+    "role": "Assassin",
+    "aliases": [
+      "karina",
+      "карина"
+    ],
+    "counters": [
+      "Khufra — yaqinlashishini to‘xtatadi.",
+      "Kaja / Franco — Suppress bilan qotiradi.",
+      "Radiant Armor — sehrli zararini kamaytiradi."
+    ],
+    "items": [
+      "Radiant Armor",
+      "Athena's Shield",
+      "Winter Crown"
+    ],
+    "tip": "1-skilli yonganda oddiy hujum (basic attack) qilmang — qaytarib yuboradi."
+  },
+  "karrie": {
+    "name": "Karrie",
+    "role": "Marksman",
+    "aliases": [
+      "karrie",
+      "kerri",
+      "керри"
+    ],
+    "counters": [
+      "Hayabusa / Saber — tez yaqinlashib yo‘q qiladi.",
+      "Belerick — zarbasini qaytaradi.",
+      "Lolita — skillarini qaytaradi."
+    ],
+    "items": [
+      "Blade Armor",
+      "Dominance Ice",
+      "Wind of Nature"
+    ],
+    "tip": "True damage tufayli tanklarni tez eritadi — uni birinchi o‘ldiring."
+  },
+  "khaleed": {
+    "name": "Khaleed",
+    "role": "Fighter",
+    "aliases": [
+      "khaleed",
+      "xalid",
+      "халид"
+    ],
+    "counters": [
+      "Diggie — ultasini bekor qiladi.",
+      "Dyrroth — 1v1 da ustunlik qiladi.",
+      "Baxia — 2-skilli bilan jon tiklashini kamaytiradi."
+    ],
+    "items": [
+      "Dominance Ice",
+      "Antique Cuirass",
+      "Sea Halberd"
+    ],
+    "tip": "2-skilli bilan qumda jon tiklayotganda stun bilan to‘xtating."
+  },
+  "khufra": {
+    "name": "Khufra",
+    "role": "Tank",
+    "aliases": [
+      "khufra",
+      "xufra",
+      "хуфра"
+    ],
+    "counters": [
+      "Diggie — nazoratlarini bekor qiladi.",
+      "Valir — sakrashini 2-skilli bilan qaytaradi.",
+      "Karrie — true damage bilan eritadi."
+    ],
+    "items": [
+      "Tough Boots",
+      "Radiant Armor",
+      "Immortality"
+    ],
+    "tip": "To‘p (2-skill) holatida bo‘lganda dash/sakrash ishlatmang."
+  },
+  "kimmy": {
+    "name": "Kimmy",
+    "role": "Marksman",
+    "aliases": [
+      "kimmy",
+      "kimmi",
+      "кимми"
+    ],
+    "counters": [
+      "Lolita — qalqoni bilan hamma o‘qlarini qaytaradi!",
+      "Hayabusa — tez yaqinlashib oladi.",
+      "Blade Armor — zararini qaytaradi."
+    ],
+    "items": [
+      "Radiant Armor",
+      "Athena's Shield",
+      "Blade Armor"
+    ],
+    "tip": "Qalqoni bor Lolita Kimmyni butunlay foydasiz qilib qo‘yadi."
+  },
+  "lancelot": {
+    "name": "Lancelot",
+    "role": "Assassin",
+    "aliases": [
+      "lancelot",
+      "lanselot",
+      "ланселот",
+      "ланс"
+    ],
+    "counters": [
+      "Khufra — sakrashlarini to‘xtatadi.",
+      "Phoveus — ko‘p dash qilgani uchun ustunlik oladi.",
+      "Minsitthar — ultasi ichida skillarini bloklaydi."
+    ],
+    "items": [
+      "Antique Cuirass",
+      "Wind of Nature",
+      "Winter Crown"
+    ],
+    "tip": "Minionlar orasida turmaslikka harakat qiling."
+  },
+  "lapu_lapu": {
+    "name": "Lapu-Lapu",
+    "role": "Fighter",
+    "aliases": [
+      "lapu-lapu",
+      "lapu",
+      "лапу-лапу",
+      "лапу"
+    ],
+    "counters": [
+      "Dyrroth — zirhini kesib 1v1 da yutadi.",
+      "Esmeralda — qalqonini yutadi.",
+      "Karrie — true damage bilan eritadi."
+    ],
+    "items": [
+      "Dominance Ice",
+      "Antique Cuirass",
+      "Sea Halberd"
+    ],
+    "tip": "Ultasi paytida 3 ta katta zarba beradi — yon tomonga qoching."
+  },
+  "layla": {
+    "name": "Layla",
+    "role": "Marksman",
+    "aliases": [
+      "layla",
+      "leyla",
+      "лайла",
+      "лейла"
+    ],
+    "counters": [
+      "Hayabusa — bir zumda yaqinlashib yo‘q qiladi.",
+      "Saber — butazor ichidan oladi.",
+      "Natalia — ko‘rinmas bo‘lib hujum qiladi."
+    ],
+    "items": [
+      "Blade Armor",
+      "Dominance Ice",
+      "Twilight Armor"
+    ],
+    "tip": "O‘yinni kech bosqichga cho‘zmang."
+  },
+  "leomord": {
+    "name": "Leomord",
+    "role": "Fighter",
+    "aliases": [
+      "leomord",
+      "леоморд"
+    ],
+    "counters": [
+      "Khufra — otga minganda sakrashini to‘xtatadi.",
+      "Valir — itarib yuboradi.",
+      "Baxia — jon tiklashini kamaytiradi."
+    ],
+    "items": [
+      "Dominance Ice",
+      "Antique Cuirass",
+      "Wind of Nature"
+    ],
+    "tip": "Otiga mingan paytda (ultasi) u bilan uzoq jang qilmang."
+  },
+  "lesley": {
+    "name": "Lesley",
+    "role": "Marksman",
+    "aliases": [
+      "lesley",
+      "lesli",
+      "лесли"
+    ],
+    "counters": [
+      "Saber — butazordan chiqib oladi.",
+      "Hayabusa — ko‘rinmasligidan qochishga qo‘ymaydi.",
+      "Twilight Armor — true damage ini kamaytiradi."
+    ],
+    "items": [
+      "Twilight Armor",
+      "Blade Armor",
+      "Wind of Nature"
+    ],
+    "tip": "Kech o‘yinda bitta o‘q bilan ko‘p HP oladi — erta bosim o‘tkazing."
+  },
+  "ling": {
+    "name": "Ling",
+    "role": "Assassin",
+    "aliases": [
+      "ling",
+      "линг"
+    ],
+    "counters": [
+      "Kaja / Franco — ultasi bilan to‘xtatadi.",
+      "Khufra — devordan sakraganda ushlaydi.",
+      "Saber — qilich terishga qo‘ymaydi."
+    ],
+    "items": [
+      "Antique Cuirass",
+      "Wind of Nature",
+      "Winter Crown"
+    ],
+    "tip": "Moviy Baffga (Blue Buff) juda bog‘liq."
+  },
+  "lolita": {
+    "name": "Lolita",
+    "role": "Support",
+    "aliases": [
+      "lolita",
+      "лолита"
+    ],
+    "counters": [
+      "Diggie — ultasini bekor qiladi.",
+      "Valir — itarib yuboradi.",
+      "Dyrroth — qalqonini aylanib o‘tib zarar beradi."
+    ],
+    "items": [
+      "Tough Boots",
+      "Purify (spell)",
+      "Dominance Ice"
+    ],
+    "tip": "Qalqoni yoqilganda snaryadli (o‘qli) skillaringizni otmang."
+  },
+  "lunox": {
+    "name": "Lunox",
+    "role": "Mage",
+    "aliases": [
+      "lunox",
+      "lunoks",
+      "лунокс"
+    ],
+    "counters": [
+      "Hayabusa / Ling — yorug‘lik ultasi tugagach oladi.",
+      "Khufra — harakatini to‘xtatadi.",
+      "Athena's Shield — zararini kamaytiradi."
+    ],
+    "items": [
+      "Athena's Shield",
+      "Radiant Armor",
+      "Winter Crown"
+    ],
+    "tip": "Yorug‘lik ultasi (sariq shar) yonganda hujum qilmang — unga zarar tegmaydi."
+  },
+  "luo_yi": {
+    "name": "Luo Yi",
+    "role": "Mage",
+    "aliases": [
+      "luo yi",
+      "luo",
+      "луо йи",
+      "луо"
+    ],
+    "counters": [
+      "Hayabusa — bir kombo bilan yo‘q qiladi.",
+      "Diggie — tortishini bekor qiladi.",
+      "Athena's Shield — zararini keskin kamaytiradi."
+    ],
+    "items": [
+      "Athena's Shield",
+      "Tough Boots",
+      "Radiant Armor"
+    ],
+    "tip": "Ustida yin/yang belgisi tushsa, jamoadoshlaringizdan uzoqlashing."
+  },
+  "lylia": {
+    "name": "Lylia",
+    "role": "Mage",
+    "aliases": [
+      "lylia",
+      "liliya",
+      "лилия"
+    ],
+    "counters": [
+      "Hayabusa / Saber — ultasini bosishga ulgurmasdan oladi.",
+      "Khufra — sekinlashtirishiga qaramay ushlaydi.",
+      "Athena's Shield — zararini kamaytiradi."
+    ],
+    "items": [
+      "Radiant Armor",
+      "Athena's Shield",
+      "Tough Boots"
+    ],
+    "tip": "Qora poyafzal (ultasi) bor joyga qaytib borishini hisobga oling."
+  },
+  "martis": {
+    "name": "Martis",
+    "role": "Fighter",
+    "aliases": [
+      "martis",
+      "мартис"
+    ],
+    "counters": [
+      "Kaja / Franco — 2-skilli paytida Suppress bilan to‘xtatadi.",
+      "Phoveus — ko‘p dash qilgani uchun qiynaydi.",
+      "Dyrroth — zirhini kesadi."
+    ],
+    "items": [
+      "Dominance Ice",
+      "Antique Cuirass",
+      "Wind of Nature"
+    ],
+    "tip": "2-skilli paytida stun ishlamaydi — tugashini kutib hujum qiling."
+  },
+  "masha": {
+    "name": "Masha",
+    "role": "Fighter",
+    "aliases": [
+      "masha",
+      "маша"
+    ],
+    "counters": [
+      "Karrie — true damage bilan 3 ta HP qatorini eritadi.",
+      "Baxia — jon tiklashini kamaytiradi.",
+      "Dyrroth — zirhini kesadi."
+    ],
+    "items": [
+      "Dominance Ice",
+      "Antique Cuirass",
+      "Wind of Nature"
+    ],
+    "tip": "Masha minorani (turret) juda tez sindiradi — laynini bo‘sh qoldirmang."
+  },
+  "mathilda": {
+    "name": "Mathilda",
+    "role": "Support",
+    "aliases": [
+      "mathilda",
+      "matilda",
+      "матильда"
+    ],
+    "counters": [
+      "Khufra — 2-skilli bilan uchishlarini to‘xtatadi.",
+      "Minsitthar — ultasi ichida sakray olmaydi.",
+      "Esmeralda — qalqonini yutadi."
+    ],
+    "items": [
+      "Athena's Shield",
+      "Radiant Armor",
+      "Dominance Ice"
+    ],
+    "tip": "Ultasini bosib uchganda jamoadoshlaringiz bilan birga turing."
+  },
+  "melissa": {
+    "name": "Melissa",
+    "role": "Marksman",
+    "aliases": [
+      "melissa",
+      "melisa",
+      "мелисса"
+    ],
+    "counters": [
+      "Franco — Suppress bilan ultasi ichiga tortib oladi.",
+      "Hayabusa — uzoqdan soyasi bilan oladi.",
+      "Mage burst (Eudora / Kagura) — ultasi ichida ham zarar beradi."
+    ],
+    "items": [
+      "Blade Armor",
+      "Dominance Ice",
+      "Wind of Nature"
+    ],
+    "tip": "Ultasi (himoya gumbazi) yonganda yaqin masofali geroylar kirolmaydi."
+  },
+  "minotaur": {
+    "name": "Minotaur",
+    "role": "Tank",
+    "aliases": [
+      "minotaur",
+      "mino",
+      "минотавр"
+    ],
+    "counters": [
+      "Diggie — ultasining havoga ko‘tarishini bekor qiladi.",
+      "Karrie — true damage bilan eritadi.",
+      "Baxia — jon tiklashini kamaytiradi."
+    ],
+    "items": [
+      "Dominance Ice",
+      "Tough Boots",
+      "Purify (spell)"
+    ],
+    "tip": "3 marta yerga urganda (ultasi) orqaga qochishga harakat qiling."
+  },
+  "minsitthar": {
+    "name": "Minsitthar",
+    "role": "Fighter",
+    "aliases": [
+      "minsitthar",
+      "minsitar",
+      "минситтар"
+    ],
+    "counters": [
+      "Dyrroth — dash qilmasdan ham katta zarar beradi.",
+      "Valir — itarib yuboradi.",
+      "Karrie — tez eritadi."
+    ],
+    "items": [
+      "Dominance Ice",
+      "Sea Halberd",
+      "Antique Cuirass"
+    ],
+    "tip": "Ultasi (qalqonli maydon) ichida Flicker va dash ishlamaydi — piyoda chiqing."
+  },
+  "miya": {
+    "name": "Miya",
+    "role": "Marksman",
+    "aliases": [
+      "miya",
+      "мия",
+      "miyya"
+    ],
+    "counters": [
+      "Belerick — passivkasi bilan zarbasini o‘ziga qaytaradi.",
+      "Saber — ultasi bilan bir zumda yo‘q qiladi.",
+      "Karina — 1-skilli bilan oddiy zarbalarga immunitet oladi."
+    ],
+    "items": [
+      "Blade Armor",
+      "Dominance Ice",
+      "Wind of Nature"
+    ],
+    "tip": "Qochish uchun ultasini ishlatgandan keyin hujum qiling."
+  },
+  "moskov": {
+    "name": "Moskov",
+    "role": "Marksman",
+    "aliases": [
+      "moskov",
+      "москов"
+    ],
+    "counters": [
+      "Belerick — tez hujumini o‘ziga qaytaradi.",
+      "Hayabusa — bir kombo bilan yo‘q qiladi.",
+      "Khufra — sakrashini to‘xtatadi."
+    ],
+    "items": [
+      "Blade Armor",
+      "Dominance Ice",
+      "Wind of Nature"
+    ],
+    "tip": "Devorlar yonida turmang — 2-skilli bilan devorga mixlab stun beradi."
+  },
+  "nana": {
+    "name": "Nana",
+    "role": "Mage",
+    "aliases": [
+      "nana",
+      "нана"
+    ],
+    "counters": [
+      "Hayabusa — passivkasini tushirib o‘ldiradi.",
+      "Lancelot — 2-skilli bilan Molinadan qochadi.",
+      "Kagura — masofadan bosim o‘tkazadi."
+    ],
+    "items": [
+      "Athena's Shield",
+      "Tough Boots",
+      "Winter Crown"
+    ],
+    "tip": "Molina (mushuk) ni boshqa narsaga sarflashini kuting."
+  },
+  "natalia": {
+    "name": "Natalia",
+    "role": "Assassin",
+    "aliases": [
+      "natalia",
+      "natasha",
+      "наталья"
+    ],
+    "counters": [
+      "Hylos — doirasi bilan ko‘rinmasligini ochadi.",
+      "Aldous — ultasi bilan xaritada ko‘rsatadi.",
+      "Saber — bir kombo bilan oladi."
+    ],
+    "items": [
+      "Antique Cuirass",
+      "Wind of Nature",
+      "Dominance Ice"
+    ],
+    "tip": "Boshingiz ustida undov (!) belgisi chiqsa, darrov jamoangiz yoniga qoching."
+  },
+  "natan": {
+    "name": "Natan",
+    "role": "Marksman",
+    "aliases": [
+      "natan",
+      "натан"
+    ],
+    "counters": [
+      "Lolita — qalqoni bilan hamma o‘qlarini qaytaradi!",
+      "Hayabusa — tez yaqinlashib oladi.",
+      "Radiant Armor — sehrli zararini kamaytiradi."
+    ],
+    "items": [
+      "Radiant Armor",
+      "Athena's Shield",
+      "Winter Crown"
+    ],
+    "tip": "Natan sehrli (magic) zarar beradi — unga qarshi Blade Armor emas, Radiant Armor oling."
+  },
+  "nolan": {
+    "name": "Nolan",
+    "role": "Assassin",
+    "aliases": [
+      "nolan",
+      "нолан"
+    ],
+    "counters": [
+      "Khufra — dashlarini to‘xtatadi.",
+      "Phoveus — ultasi tez-tez ochiladi.",
+      "Franco — Suppress bilan to‘xtatadi."
+    ],
+    "items": [
+      "Antique Cuirass",
+      "Wind of Nature",
+      "Immortality"
+    ],
+    "tip": "U qoldirgan yoriq (rift) chiziqlari ustida turmang."
+  },
+  "novaria": {
+    "name": "Novaria",
+    "role": "Mage",
+    "aliases": [
+      "novaria",
+      "novariya",
+      "новария"
+    ],
+    "counters": [
+      "Hayabusa / Fanny — uzoq masofani bir zumda yengadi.",
+      "Natalia — ko‘rinmas bo‘lib orqasidan hujum qiladi.",
+      "Lolita — qalqoni bilan sharlarini qaytaradi."
+    ],
+    "items": [
+      "Athena's Shield",
+      "Radiant Armor",
+      "Winter Crown"
+    ],
+    "tip": "2-skilli tushmasligi uchun to‘g‘ri chiziq bo‘ylab yurmang."
+  },
+  "odette": {
+    "name": "Odette",
+    "role": "Mage",
+    "aliases": [
+      "odette",
+      "odetta",
+      "одетта"
+    ],
+    "counters": [
+      "Akai / Valir — ultasini buzib tashlaydi.",
+      "Franco — Suppress bilan to‘xtatadi.",
+      "Chou — tepib ultasini bekor qiladi."
+    ],
+    "items": [
+      "Athena's Shield",
+      "Radiant Armor",
+      "Winter Crown"
+    ],
+    "tip": "Ultasi paytida har qanday CC (stun/knockback) uni to‘xtatadi."
+  },
+  "paquito": {
+    "name": "Paquito",
+    "role": "Fighter",
+    "aliases": [
+      "paquito",
+      "pako",
+      "pakito",
+      "пакито",
+      "пако"
+    ],
+    "counters": [
+      "Phoveus — har sakraganda ultasi ishlaydi.",
+      "Esmeralda — qalqonlarini o‘ziga yutadi.",
+      "Khufra — dashlarini to‘xtatadi."
+    ],
+    "items": [
+      "Antique Cuirass",
+      "Dominance Ice",
+      "Blade Armor"
+    ],
+    "tip": "Uzoq 1v1 jang qilmang. Skillarini sarflagach hujumga o‘ting."
+  },
+  "pharsa": {
+    "name": "Pharsa",
+    "role": "Mage",
+    "aliases": [
+      "pharsa",
+      "farsa",
+      "фарса"
+    ],
+    "counters": [
+      "Hayabusa / Ling — ultasi paytida tez oladi.",
+      "Khufra — qush bo‘lib uchishini to‘xtatadi.",
+      "Chou — tepib ultasini buzadi."
+    ],
+    "items": [
+      "Athena's Shield",
+      "Radiant Armor",
+      "Winter Crown"
+    ],
+    "tip": "Ultasining doiralaridan tezda chiqing va uning o‘ziga yaqinlashib hujum qiling."
+  },
+  "phoveus": {
+    "name": "Phoveus",
+    "role": "Fighter",
+    "aliases": [
+      "phoveus",
+      "foveus",
+      "фовеус",
+      "фови"
+    ],
+    "counters": [
+      "Esmeralda — qalqonini yutib, bosim o‘tkazadi.",
+      "Dyrroth — dash qilmasdan ham katta zarar beradi.",
+      "Karrie — true damage bilan tez eritadi."
+    ],
+    "items": [
+      "Sea Halberd",
+      "Dominance Ice",
+      "Radiant Armor"
+    ],
+    "tip": "Unga qarshi sakrash/dash ko‘p bo‘lgan geroylar olmang."
+  },
+  "popol_and_kupa": {
+    "name": "Popol and Kupa",
+    "role": "Marksman",
+    "aliases": [
+      "popol",
+      "kupa",
+      "пополь",
+      "купа"
+    ],
+    "counters": [
+      "Hayabusa — bir zumda Popolning o‘ziga yetadi.",
+      "Saber — butazordan chiqib oladi.",
+      "Lancelot — itidan o‘tib Popolga uradi."
+    ],
+    "items": [
+      "Blade Armor",
+      "Dominance Ice",
+      "Wind of Nature"
+    ],
+    "tip": "Butazorlardagi tuzoqlariga (trap) tushmaslikka ehtiyot bo‘ling."
+  },
+  "rafaela": {
+    "name": "Rafaela",
+    "role": "Support",
+    "aliases": [
+      "rafaela",
+      "rafael",
+      "рафаэла"
+    ],
+    "counters": [
+      "Baxia — jon tiklashini kamaytiradi.",
+      "Saber / Hayabusa — tez yo‘q qiladi.",
+      "Khufra — tezligiga qaramay ushlaydi."
+    ],
+    "items": [
+      "Dominance Ice",
+      "Sea Halberd",
+      "Glowing Wand"
+    ],
+    "tip": "Ultasidan (to‘g‘ri chiziqli stun) yon tomonga qoching."
+  },
+  "roger": {
+    "name": "Roger",
+    "role": "Fighter",
+    "aliases": [
+      "roger",
+      "rojer",
+      "роджер"
+    ],
+    "counters": [
+      "Alucard / Dyrroth — yaqin masofada bosim o‘tkazadi.",
+      "Khufra — bo‘ri sakrashini to‘xtatadi.",
+      "Saber — bir kombo bilan oladi."
+    ],
+    "items": [
+      "Antique Cuirass",
+      "Dominance Ice",
+      "Wind of Nature"
+    ],
+    "tip": "HP ingiz kam bo‘lsa bo‘ri holatida sizni tez quvib yetadi."
+  },
+  "ruby": {
+    "name": "Ruby",
+    "role": "Fighter",
+    "aliases": [
+      "ruby",
+      "rubi",
+      "руби"
+    ],
+    "counters": [
+      "Baxia — jon tiklashini 50% kamaytiradi.",
+      "Phoveus — sakrashlari tufayli ultasini ko‘p bosadi.",
+      "Diggie — tortish va stunlarini bekor qiladi."
+    ],
+    "items": [
+      "Dominance Ice",
+      "Sea Halberd",
+      "Glowing Wand"
+    ],
+    "tip": "Rubiga qarshi albatta anti-heal predmet oling."
+  },
+  "saber": {
+    "name": "Saber",
+    "role": "Assassin",
+    "aliases": [
+      "saber",
+      "seyber",
+      "сабер",
+      "сейбер"
+    ],
+    "counters": [
+      "Diggie — ultasi bilan qutqaradi.",
+      "Argus — ultasi bilan tirik qoladi.",
+      "Benedetta — 2-skilli bilan himoyalanadi."
+    ],
+    "items": [
+      "Antique Cuirass",
+      "Wind of Nature",
+      "Immortality"
+    ],
+    "tip": "Yolg‘iz yurmang va butazorlardan uzoqroq turing."
+  },
+  "selena": {
+    "name": "Selena",
+    "role": "Assassin",
+    "aliases": [
+      "selena",
+      "селена"
+    ],
+    "counters": [
+      "Diggie — 3 soniyalik stunini bekor qiladi.",
+      "Khufra — dashlarini to‘xtatadi.",
+      "Purify — stun tushishi bilan chiqish."
+    ],
+    "items": [
+      "Athena's Shield",
+      "Tough Boots",
+      "Purify (spell)"
+    ],
+    "tip": "Xaritaga qarab turing va daryo/butazorlardan ehtiyotkorlik bilan o‘ting."
+  },
+  "silvanna": {
+    "name": "Silvanna",
+    "role": "Fighter",
+    "aliases": [
+      "silvanna",
+      "silvana",
+      "сильванна"
+    ],
+    "counters": [
+      "Diggie — ultasi (qafas) dan chiqaradi.",
+      "Chou — 2-skilli bilan stunini buzadi.",
+      "Radiant Armor — 2-skilli zararini kamaytiradi."
+    ],
+    "items": [
+      "Radiant Armor",
+      "Tough Boots",
+      "Purify (spell)"
+    ],
+    "tip": "Ultasi tushishi bilan stun bersangiz, 2-skilli to‘xtab qoladi."
+  },
+  "sun": {
+    "name": "Sun",
+    "role": "Fighter",
+    "aliases": [
+      "sun",
+      "san",
+      "maymun",
+      "сан"
+    ],
+    "counters": [
+      "Silvanna / Ruby — klonlari orasida ko‘p jon tiklaydi.",
+      "X.Borg — masofadan klonlari bilan birga yo‘q qiladi.",
+      "Phoveus — ko‘p dash qilgani uchun ustunlik oladi."
+    ],
+    "items": [
+      "Dominance Ice",
+      "Sea Halberd",
+      "Antique Cuirass"
+    ],
+    "tip": "Sun minorani juda tez sindiradi — uni nazorat qiling."
+  },
+  "terizla": {
+    "name": "Terizla",
+    "role": "Fighter",
+    "aliases": [
+      "terizla",
+      "теризла"
+    ],
+    "counters": [
+      "Karrie / X.Borg — true damage bilan tez eritadi.",
+      "Valir — 2-skilli bilan yaqinlashtirmaydi.",
+      "Dyrroth — zirhini kesib katta zarar beradi."
+    ],
+    "items": [
+      "Dominance Ice",
+      "Sea Halberd",
+      "Tough Boots"
+    ],
+    "tip": "2-skilli (3 ta bolg‘a zarbasi) juda sekin, yon tomonga qochish oson."
+  },
+  "thamuz": {
+    "name": "Thamuz",
+    "role": "Fighter",
+    "aliases": [
+      "thamuz",
+      "tamuz",
+      "тамуз"
+    ],
+    "counters": [
+      "Dyrroth — zirhini kesib 1v1 da yutadi.",
+      "Valir — yaqinlashtirmaydi.",
+      "Baxia — ultasi paytidagi jon tiklashini kesadi."
+    ],
+    "items": [
+      "Dominance Ice",
+      "Sea Halberd",
+      "Antique Cuirass"
+    ],
+    "tip": "Ultasi (olov) yonganda uzoqlashing, tugagach hujum qiling."
+  },
+  "tigreal": {
+    "name": "Tigreal",
+    "role": "Tank",
+    "aliases": [
+      "tigreal",
+      "tigril",
+      "тигрил",
+      "тигр"
+    ],
+    "counters": [
+      "Diggie — hamma nazoratini (CC) bekor qiladi.",
+      "Valir — 2-skilli bilan itarib yuboradi.",
+      "Akai — ultasi bilan jangdan chiqaradi."
+    ],
+    "items": [
+      "Tough Boots",
+      "Purify (spell)",
+      "Immortality"
+    ],
+    "tip": "Bir joyda to‘planib turmang va butazorlarga ehtiyotkorlik bilan kiring."
+  },
+  "uranus": {
+    "name": "Uranus",
+    "role": "Tank",
+    "aliases": [
+      "uranus",
+      "uran",
+      "уранус"
+    ],
+    "counters": [
+      "Baxia — jon tiklashini keskin kamaytiradi.",
+      "Dyrroth — zirhini kesib katta zarar beradi.",
+      "Karrie — true damage bilan eritadi."
+    ],
+    "items": [
+      "Dominance Ice",
+      "Sea Halberd",
+      "Glowing Wand"
+    ],
+    "tip": "Anti-heal olmasangiz Uranusni o‘ldirish deyarli imkonsiz."
+  },
+  "vale": {
+    "name": "Vale",
+    "role": "Mage",
+    "aliases": [
+      "vale",
+      "veyl",
+      "вейл"
+    ],
+    "counters": [
+      "Hayabusa / Ling — tez yaqinlashib oladi.",
+      "Athena's Shield — kombosidan omon qolishga yordam beradi.",
+      "Chou — 2-skilli bilan havoga ko‘tarilishdan qochadi."
+    ],
+    "items": [
+      "Athena's Shield",
+      "Tough Boots",
+      "Winter Crown"
+    ],
+    "tip": "Jamoa bo‘lib bir joyda turmang, ultasi hammani birga oladi."
+  },
+  "valentina": {
+    "name": "Valentina",
+    "role": "Mage",
+    "aliases": [
+      "valentina",
+      "валентина"
+    ],
+    "counters": [
+      "Hayabusa — tez yaqinlashib bosim o‘tkazadi.",
+      "Kagura — masofadan qiynaydi.",
+      "Athena's Shield — zararini kamaytiradi."
+    ],
+    "items": [
+      "Athena's Shield",
+      "Radiant Armor",
+      "Dominance Ice"
+    ],
+    "tip": "Kuchli ultali geroylar (Faramis, Tigreal, Wanwan) olsangiz Valentina uni o‘g‘irlaydi."
+  },
+  "valir": {
+    "name": "Valir",
+    "role": "Mage",
+    "aliases": [
+      "valir",
+      "валир"
+    ],
+    "counters": [
+      "Hayabusa / Ling — orqasidan tez yetib oladi.",
+      "Kagura — masofadan bosim o‘tkazadi.",
+      "Athena's Shield — zararini kamaytiradi."
+    ],
+    "items": [
+      "Athena's Shield",
+      "Radiant Armor",
+      "Tough Boots"
+    ],
+    "tip": "2-skilli bilan itarib yuboradi — unga piyoda emas, dash bilan yondashing."
+  },
+  "vexana": {
+    "name": "Vexana",
+    "role": "Mage",
+    "aliases": [
+      "vexana",
+      "veksana",
+      "вексана"
+    ],
+    "counters": [
+      "Hayabusa / Ling — tez yaqinlashib ultasidan qochadi.",
+      "Diggie — nazoratini (fear) bekor qiladi.",
+      "Chou — 2-skilli bilan stunidan chiqadi."
+    ],
+    "items": [
+      "Athena's Shield",
+      "Tough Boots",
+      "Radiant Armor"
+    ],
+    "tip": "Ritsarini (ultasini) chaqirganda uzoqlashing va minionlar ortida turing."
+  },
+  "wanwan": {
+    "name": "Wanwan",
+    "role": "Marksman",
+    "aliases": [
+      "wanwan",
+      "vanvan",
+      "ванван"
+    ],
+    "counters": [
+      "Phoveus — sakrashlari juda qulay.",
+      "Khufra — harakatini to‘xtatadi.",
+      "Franco — ultasi bilan ushlaydi."
+    ],
+    "items": [
+      "Wind of Nature",
+      "Winter Crown",
+      "Dominance Ice"
+    ],
+    "tip": "Ultasi ochilganda Winter Crown bosing."
+  },
+  "xavier": {
+    "name": "Xavier",
+    "role": "Mage",
+    "aliases": [
+      "xavier",
+      "ksavyer",
+      "ксавьер"
+    ],
+    "counters": [
+      "Hayabusa / Fanny — tez yaqinlashib yo‘q qiladi.",
+      "Natalia — orqasidan ovlaydi.",
+      "Athena's Shield — global ultasi zararini kamaytiradi."
+    ],
+    "items": [
+      "Athena's Shield",
+      "Radiant Armor",
+      "Tough Boots"
+    ],
+    "tip": "1+2 kombinatsiyasining chizig‘ida turmang."
+  },
+  "xborg": {
+    "name": "X.Borg",
+    "role": "Fighter",
+    "aliases": [
+      "x.borg",
+      "xborg",
+      "x borg",
+      "иксборг",
+      "борг"
+    ],
+    "counters": [
+      "Dyrroth — zirhini tez sindirib HP sini yeydi.",
+      "Kimmy / Brody — masofadan qalqonini sindiradi.",
+      "Gusion — burst zarar bilan tez yo‘q qiladi."
+    ],
+    "items": [
+      "Antique Cuirass",
+      "Radiant Armor",
+      "Immortality"
+    ],
+    "tip": "Firaga zirhi (oq chiziq) tushgan paytda hujum qiling."
+  },
+  "yi_sun_shin": {
+    "name": "Yi Sun-shin",
+    "role": "Assassin",
+    "aliases": [
+      "yi sun-shin",
+      "yss",
+      "и сун син"
+    ],
+    "counters": [
+      "Khufra — dashlarini to‘xtatadi.",
+      "Saber — bir kombo bilan oladi.",
+      "Natalia — ko‘rinmas bo‘lib qiynaydi."
+    ],
+    "items": [
+      "Antique Cuirass",
+      "Wind of Nature",
+      "Blade Armor"
+    ],
+    "tip": "Ultasining (osmondan o‘qlar) tushish joyidan doim harakatlanib qoching."
+  },
+  "yin": {
+    "name": "Yin",
+    "role": "Fighter",
+    "aliases": [
+      "yin",
+      "ин",
+      "инь"
+    ],
+    "counters": [
+      "Argus — arenasida ultasi bilan tirik qolib Yinni yutadi.",
+      "Wanwan — 2-skilli bilan stunidan chiqadi.",
+      "Winter Crown — arenasida kombosini kutib o‘tkazish."
+    ],
+    "items": [
+      "Antique Cuirass",
+      "Winter Crown",
+      "Wind of Nature"
+    ],
+    "tip": "Arenasiga tushganda birinchi zarbasidan (halqa stun) yon tomonga qoching."
+  },
+  "yu_zhong": {
+    "name": "Yu Zhong",
+    "role": "Fighter",
+    "aliases": [
+      "yu zhong",
+      "yuzhong",
+      "chong",
+      "чонг",
+      "ю чжун",
+      "ajdar"
+    ],
+    "counters": [
+      "Dyrroth — zirhni keskin kamaytiradi, 1v1 da yutadi.",
+      "Baxia — jon tiklashini 50% ga tushiradi.",
+      "X.Borg — masofadan true damage bilan qiynaydi."
+    ],
+    "items": [
+      "Dominance Ice",
+      "Sea Halberd",
+      "Glowing Wand"
+    ],
+    "tip": "Erta o‘yinda passivkasi to‘lguncha uzoq jang qilmang."
+  },
+  "yve": {
+    "name": "Yve",
+    "role": "Mage",
+    "aliases": [
+      "yve",
+      "iv",
+      "ив"
+    ],
+    "counters": [
+      "Hayabusa / Ling — ultasi paytida tez yaqinlashadi.",
+      "Khufra — sekinlashtirishiga qaramay yetadi.",
+      "Athena's Shield — zararini kamaytiradi."
+    ],
+    "items": [
+      "Radiant Armor",
+      "Athena's Shield",
+      "Tough Boots"
+    ],
+    "tip": "Shaxmat taxtasi (ultasi) ichidan tezda chiqing."
+  },
+  "zhask": {
+    "name": "Zhask",
+    "role": "Mage",
+    "aliases": [
+      "zhask",
+      "jask",
+      "жаск"
+    ],
+    "counters": [
+      "Retribution — minorasini (spawn) o‘rmonchi tez o‘ldiradi.",
+      "Hayabusa — soyasi bilan minorasidan qochadi.",
+      "Radiant Armor — lazeri zararini kamaytiradi."
+    ],
+    "items": [
+      "Radiant Armor",
+      "Athena's Shield",
+      "Winter Crown"
+    ],
+    "tip": "Ultasida katta minoraga kirganda jang qilmang, tugashini kuting."
+  },
+  "zhuxin": {
+    "name": "Zhuxin",
+    "role": "Mage",
+    "aliases": [
+      "zhuxin",
+      "jusin",
+      "чжусинь"
+    ],
+    "counters": [
+      "Hayabusa / Ling — tez yaqinlashib oladi.",
+      "Diggie — havoga ko‘tarib otishini bekor qiladi.",
+      "Athena's Shield — zararini kamaytiradi."
+    ],
+    "items": [
+      "Athena's Shield",
+      "Radiant Armor",
+      "Tough Boots"
+    ],
+    "tip": "2-skilli (chiroq) doirasi ichida uzoq qolib ketmang."
+  },
+  "zilong": {
+    "name": "Zilong",
+    "role": "Fighter",
+    "aliases": [
+      "zilong",
+      "zilong",
+      "зилонг"
+    ],
+    "counters": [
+      "Dyrroth — erta o‘yinda 1v1 da osongina yutadi.",
+      "Belerick — tez zarbasini o‘ziga qaytaradi.",
+      "Antique Cuirass / Blade Armor — zararini kamaytiradi."
+    ],
+    "items": [
+      "Blade Armor",
+      "Antique Cuirass",
+      "Dominance Ice"
+    ],
+    "tip": "Orqangizdan minoraga (turret) yaqinlashishiga yo‘l qo‘ymang — tez sindiradi."
+  }
+}
